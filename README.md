@@ -89,3 +89,7 @@ See [the dashboard guide](dashboard/README.md) for data source behavior, metric 
 The eight tables are customers, restaurants, delivery_partners, menu_items, orders, order_items, deliveries, and reviews. Relationships are defined in the SQL schema. Delivered revenue uses order totals, while menu revenue uses quantity times item price and does not allocate order discounts to items.
 
 This is a synthetic portfolio dataset. Findings illustrate analytical methods and do not establish real market behavior or causal effects.
+
+## Dashboard Preview
+
+![FoodPulse Dashboard](images/dashboard-overview.png)
