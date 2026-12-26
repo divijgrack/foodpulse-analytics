@@ -1,5 +1,10 @@
 # FoodPulse | Food Delivery & Restaurant Analytics
 
+## Live Dashboard
+
+[Launch FoodPulse Dashboard](https://foodpulse-analytics.streamlit.app)
+
+
 FoodPulse is an end-to-end analytics portfolio project built on synthetic food delivery data. It turns generated records into cleaned datasets, a relational MariaDB database, SQL analyses, Python visualizations, and an interactive Streamlit dashboard.
 
 ## Business questions
