@@ -1,0 +1,14 @@
+.env
+# Local Python and notebook files
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+*.session.sql
+
+# Local workspace files
+.agents/
+.claude/
+.vscode/
+.env.*
+!.env.example

@@ -1,0 +1,301 @@
+restaurant_id,name,cuisine,city,area,avg_rating,join_date
+1,"Wagle, Goswami and Taneja Kitchen",Desserts,Bengaluru,Whitefield,3.8,2022-09-01
+2,"Aggarwal, Dixit and Bahri Kitchen",Street Food,Chennai,T. Nagar,2.9,2021-02-06
+3,Saini-Om Kitchen,Mexican,Chennai,Adyar,4.1,2022-01-21
+4,Srivastava and Sons Kitchen,Chinese,Ahmedabad,Bopal,4.5,2021-08-23
+5,Chopra Ltd Kitchen,Mughlai,Chennai,Velachery,2.6,2022-08-10
+6,Sandal-Krishnamurthy Kitchen,Cafe,Mumbai,Bandra,3.9,2024-08-11
+7,"Magar, Iyengar and Ratti Kitchen",Continental,Hyderabad,Kukatpally,4.6,2024-11-07
+8,"Parikh, Char and Rai Kitchen",North Indian,Pune,Hinjewadi,4.2,2024-12-28
+9,Hayre-Konda Kitchen,Mughlai,Lucknow,Gomti Nagar,4.0,2021-06-14
+10,Bath-Nayar Kitchen,Chinese,Chennai,T. Nagar,4.6,2022-12-14
+11,Sinha-Khosla Kitchen,Chinese,Kolkata,New Town,3.5,2021-03-08
+12,"Nath, Tailor and Kari Kitchen",Street Food,Ahmedabad,Bopal,4.3,2022-12-25
+13,Babu-Bose Kitchen,Chinese,Hyderabad,Gachibowli,4.5,2023-04-23
+14,Devan and Sons Kitchen,Street Food,Lucknow,Aliganj,3.8,2024-02-04
+15,Bassi-Jayaraman Kitchen,Continental,Kolkata,New Town,4.2,2022-05-07
+16,Sachar-Warrior Kitchen,Street Food,Jaipur,Unknown,4.0,2021-02-22
+17,"Bora, Chauhan and Sastry Kitchen",Chinese,Ahmedabad,Navrangpura,4.0,2022-10-26
+18,"Deshmukh, Kant and Kala Kitchen",South Indian,Kolkata,New Town,3.2,2022-09-16
+19,Prabhakar Inc Kitchen,Mughlai,Bengaluru,Whitefield,3.3,2023-07-01
+20,Kunda Inc Kitchen,Cafe,Chennai,T. Nagar,3.5,2021-05-26
+21,"Rege, Dara and Mand Kitchen",Street Food,Mumbai,Powai,3.3,2023-06-15
+22,"Sengupta, Kadakia and Chander Kitchen",Mughlai,Kolkata,Salt Lake,4.2,2022-08-09
+23,Khalsa-Dani Kitchen,Chinese,Ahmedabad,Bopal,4.1,2023-12-16
+24,Krishna PLC Kitchen,Continental,Chennai,Adyar,2.9,2024-12-08
+25,"Khosla, Basu and Soni Kitchen",Mexican,Hyderabad,Kukatpally,3.8,2021-11-29
+26,"Malhotra, Ganesh and Ahuja Kitchen",Fast Food,Bengaluru,Whitefield,4.6,2024-01-07
+27,Kalita-Sabharwal Kitchen,Desserts,Kolkata,Park Street,4.5,2021-07-06
+28,Chaudhry-Chakrabarti Kitchen,Continental,Kolkata,Salt Lake,3.5,2024-12-10
+29,"Karnik, Mall and Acharya Kitchen",Mughlai,Pune,Baner,4.4,2022-12-04
+30,Palla-Parikh Kitchen,South Indian,Ahmedabad,Satellite,4.3,2023-12-26
+31,Gala-Bala Kitchen,Fast Food,Ahmedabad,Satellite,4.2,2024-02-10
+32,"Chatterjee, Bail and Maharaj Kitchen",Mughlai,Chennai,T. Nagar,4.4,2023-06-08
+33,Gera and Sons Kitchen,Street Food,Bengaluru,Indiranagar,3.5,2022-07-16
+34,Bath Ltd Kitchen,Street Food,Jaipur,Vaishali Nagar,2.9,2024-01-07
+35,Hayre and Sons Kitchen,Mughlai,Pune,Hinjewadi,3.7,2022-11-27
+36,Deo LLC Kitchen,Biryani,Kolkata,Park Street,3.2,2023-08-21
+37,Bhat-Sengupta Kitchen,Mughlai,Lucknow,Hazratganj,3.4,2023-06-15
+38,Desai Inc Kitchen,Fast Food,Hyderabad,Kukatpally,3.2,2022-11-10
+39,Jayaraman LLC Kitchen,Fast Food,Kolkata,New Town,4.6,2021-06-21
+40,"Mistry, Sankaran and Dube Kitchen",Cafe,Bengaluru,Koramangala,3.4,2022-03-04
+41,"Bhatnagar, Dutt and Som Kitchen",Cafe,Jaipur,Mansarovar,4.5,2024-10-02
+42,Amble-Garg Kitchen,Continental,Bengaluru,Koramangala,4.0,2023-01-30
+43,Banerjee-Walia Kitchen,Italian,Chennai,Adyar,3.6,2023-07-19
+44,Salvi Inc Kitchen,Chinese,Hyderabad,Gachibowli,3.8,2022-01-13
+45,Dugar and Sons Kitchen,Street Food,Bengaluru,Whitefield,3.5,2023-10-29
+46,Dube Group Kitchen,Continental,Pune,Kothrud,3.6,2022-12-13
+47,Saran and Sons Kitchen,Fast Food,Lucknow,Hazratganj,3.7,2021-11-16
+48,"Ganesan, Lata and Venkatesh Kitchen",Biryani,Mumbai,Andheri,4.7,2021-08-02
+49,"Wali, Narayan and Sethi Kitchen",Biryani,Delhi,Saket,4.3,2022-08-01
+50,Walia Ltd Kitchen,Mughlai,Mumbai,Powai,3.6,2023-04-07
+51,"Kale, Sen and Sandal Kitchen",North Indian,Mumbai,Bandra,3.9,2022-02-14
+52,Saxena LLC Kitchen,Cafe,Delhi,Dwarka,4.5,2021-12-25
+53,Lad-Kala Kitchen,Italian,Chennai,Velachery,4.3,2022-01-29
+54,"Bahri, Hayre and Ravi Kitchen",Italian,Ahmedabad,Bopal,3.7,2022-03-05
+55,Prashad-Wason Kitchen,Cafe,Kolkata,Park Street,4.7,2023-12-16
+56,Chand-D’Alia Kitchen,Continental,Ahmedabad,Navrangpura,3.9,2022-12-31
+57,"Date, Bhagat and Karpe Kitchen",Chinese,Ahmedabad,Satellite,4.1,2022-11-17
+58,"Walla, Chowdhury and Srinivas Kitchen",Mexican,Hyderabad,Kukatpally,2.6,2021-08-26
+59,Deshmukh-Bera Kitchen,Cafe,Lucknow,Hazratganj,2.6,2023-03-07
+60,"Gole, Yohannan and Kata Kitchen",Continental,Mumbai,Andheri,4.0,2024-11-07
+61,Khosla Inc Kitchen,Biryani,Kolkata,Salt Lake,4.3,2023-12-26
+62,"Borah, Khurana and Yohannan Kitchen",Continental,Mumbai,Powai,3.9,2022-10-15
+63,"Chacko, Nori and Vohra Kitchen",Fast Food,Ahmedabad,Satellite,4.6,2022-03-25
+64,"Chander, Lad and Lal Kitchen",Desserts,Bengaluru,Whitefield,2.7,2022-05-30
+65,Deshpande-Gokhale Kitchen,Cafe,Delhi,Saket,4.7,2021-02-09
+66,Sane Group Kitchen,Mughlai,Hyderabad,Madhapur,3.9,2021-02-12
+67,Dey and Sons Kitchen,Cafe,Kolkata,Park Street,3.8,2024-02-09
+68,"Chakraborty, Vasa and Divan Kitchen",Mexican,Bengaluru,Whitefield,4.0,2024-05-16
+69,"Sathe, Bora and Sami Kitchen",Street Food,Delhi,Saket,4.8,2024-11-16
+70,"Buch, Nagy and Sharma Kitchen",North Indian,Hyderabad,Gachibowli,2.4,2023-07-04
+71,Majumdar LLC Kitchen,Desserts,Ahmedabad,Satellite,4.9,2024-09-19
+72,Bali Inc Kitchen,Mexican,Lucknow,Hazratganj,4.7,2022-09-01
+73,Bajwa Ltd Kitchen,Desserts,Kolkata,Salt Lake,3.9,2022-01-07
+74,Chacko LLC Kitchen,Mughlai,Chennai,T. Nagar,4.2,2021-12-25
+75,Bumb Inc Kitchen,Biryani,Hyderabad,Madhapur,3.7,2021-12-12
+76,"Gupta, Srivastava and Chaudhari Kitchen",Desserts,Jaipur,Mansarovar,3.3,2023-12-25
+77,Yohannan-Prabhu Kitchen,Fast Food,Mumbai,Bandra,4.5,2021-01-15
+78,Bal Ltd Kitchen,Biryani,Mumbai,Powai,4.1,2024-10-13
+79,Pandit LLC Kitchen,Biryani,Delhi,Dwarka,4.6,2024-02-07
+80,Contractor-Thaman Kitchen,Biryani,Delhi,Dwarka,4.8,2022-07-11
+81,"Mann, Master and Lal Kitchen",North Indian,Pune,Baner,3.6,2023-10-23
+82,Chada PLC Kitchen,North Indian,Lucknow,Aliganj,4.5,2021-07-17
+83,Zacharia Group Kitchen,North Indian,Kolkata,Park Street,4.7,2022-09-23
+84,Swaminathan-Vig Kitchen,Mughlai,Hyderabad,Madhapur,4.2,2021-06-09
+85,Dora and Sons Kitchen,Cafe,Delhi,Rohini,4.6,2021-06-13
+86,Thaker-Basak Kitchen,Biryani,Kolkata,Salt Lake,4.9,2021-01-10
+87,Raghavan-Singh Kitchen,Continental,Delhi,Saket,4.7,2024-03-08
+88,Tripathi Group Kitchen,Chinese,Lucknow,Hazratganj,4.7,2023-12-23
+89,Bal-Basu Kitchen,Biryani,Pune,Baner,4.6,2024-07-28
+90,"Bawa, Agate and Lal Kitchen",Chinese,Chennai,T. Nagar,3.8,2024-12-04
+91,Purohit LLC Kitchen,Italian,Lucknow,Gomti Nagar,4.7,2024-11-10
+92,"Om, Chakrabarti and Pathak Kitchen",Fast Food,Hyderabad,Madhapur,4.7,2024-12-21
+93,"Varty, Maharaj and Wagle Kitchen",Italian,Pune,Kothrud,4.6,2021-01-24
+94,Ravel Group Kitchen,Italian,Chennai,Adyar,3.9,2024-02-20
+95,"Das, Keer and Sachar Kitchen",Desserts,Delhi,Rohini,4.0,2023-11-23
+96,Luthra PLC Kitchen,Street Food,Bengaluru,Indiranagar,4.4,2021-08-25
+97,Nagy LLC Kitchen,Chinese,Delhi,Saket,3.6,2021-07-19
+98,"Bawa, Pau and Mukherjee Kitchen",South Indian,Mumbai,Andheri,3.3,2024-11-29
+99,Prashad Ltd Kitchen,Chinese,Kolkata,Salt Lake,4.8,2024-07-13
+100,Baral Ltd Kitchen,Cafe,Bengaluru,Whitefield,4.5,2022-04-24
+101,Bera-Ray Kitchen,Continental,Hyderabad,Madhapur,2.2,2021-04-20
+102,Khosla Group Kitchen,South Indian,Jaipur,Vaishali Nagar,4.7,2022-05-03
+103,"Sharma, Pant and Badal Kitchen",North Indian,Chennai,Velachery,4.1,2021-01-08
+104,"Vora, Goyal and Dass Kitchen",Cafe,Kolkata,New Town,4.6,2023-10-02
+105,Bhat LLC Kitchen,Continental,Kolkata,Salt Lake,3.9,2022-07-10
+106,Das Group Kitchen,Cafe,Delhi,Saket,4.3,2021-03-13
+107,Wadhwa-Dash Kitchen,Continental,Kolkata,New Town,4.2,2024-12-02
+108,"Wadhwa, Ahluwalia and Lal Kitchen",Fast Food,Delhi,Saket,4.0,2024-04-21
+109,"Kuruvilla, Goel and Som Kitchen",North Indian,Kolkata,Salt Lake,4.3,2024-08-14
+110,Kothari-Varty Kitchen,Mughlai,Kolkata,Salt Lake,3.4,2024-12-28
+111,Radhakrishnan Ltd Kitchen,Street Food,Jaipur,Mansarovar,3.5,2021-01-21
+112,Wadhwa Ltd Kitchen,Cafe,Lucknow,Aliganj,4.3,2024-02-07
+113,Ratta LLC Kitchen,Chinese,Bengaluru,Indiranagar,3.7,2024-02-25
+114,Dubey Ltd Kitchen,Chinese,Delhi,Dwarka,4.4,2024-02-17
+115,Dhaliwal Ltd Kitchen,Fast Food,Chennai,T. Nagar,4.8,2022-01-23
+116,Merchant-Garde Kitchen,Mughlai,Hyderabad,Madhapur,3.1,2022-07-25
+117,"Mohanty, Reddy and Mishra Kitchen",Cafe,Kolkata,New Town,4.6,2024-09-19
+118,Bail and Sons Kitchen,Biryani,Jaipur,Mansarovar,4.1,2021-04-07
+119,De-Pillay Kitchen,Biryani,Delhi,Dwarka,4.3,2023-07-26
+120,"Wadhwa, Sankar and Kala Kitchen",Fast Food,Jaipur,Mansarovar,4.7,2024-03-04
+121,Mukherjee LLC Kitchen,North Indian,Jaipur,Mansarovar,4.1,2024-03-11
+122,Shere Inc Kitchen,Mughlai,Lucknow,Hazratganj,4.6,2023-05-23
+123,Manne-Ramakrishnan Kitchen,Biryani,Bengaluru,Whitefield,4.7,2024-01-26
+124,Pant LLC Kitchen,Street Food,Delhi,Dwarka,4.0,2024-08-21
+125,Basak-Grover Kitchen,Desserts,Mumbai,Powai,4.2,2024-01-24
+126,Karnik-Pillay Kitchen,Mughlai,Mumbai,Andheri,3.4,2021-06-19
+127,Grover-Memon Kitchen,Italian,Bengaluru,Whitefield,3.3,2021-12-24
+128,Bajaj Ltd Kitchen,Chinese,Pune,Hinjewadi,3.7,2022-03-22
+129,Singhal Group Kitchen,Chinese,Bengaluru,Indiranagar,4.2,2022-05-17
+130,Sabharwal-Mammen Kitchen,Italian,Delhi,Rohini,3.2,2022-06-11
+131,Varghese-Wali Kitchen,Street Food,Lucknow,Aliganj,4.4,2021-11-18
+132,"Bajaj, Kara and Chopra Kitchen",North Indian,Jaipur,Vaishali Nagar,4.7,2023-09-26
+133,Khurana-Tella Kitchen,North Indian,Lucknow,Gomti Nagar,4.0,2021-06-11
+134,"Gokhale, Majumdar and Narula Kitchen",Cafe,Bengaluru,Indiranagar,3.5,2024-02-25
+135,"Desai, Shroff and Bhatia Kitchen",Chinese,Kolkata,New Town,4.4,2023-08-21
+136,"Oak, Barad and Mann Kitchen",Street Food,Kolkata,Salt Lake,4.1,2024-11-05
+137,"Bhandari, Manne and Khare Kitchen",Street Food,Mumbai,Powai,4.5,2021-01-10
+138,Kalita and Sons Kitchen,Street Food,Lucknow,Hazratganj,4.7,2022-03-08
+139,Hari-Vora Kitchen,Mughlai,Pune,Baner,4.6,2024-08-05
+140,Murty-Das Kitchen,Mughlai,Lucknow,Aliganj,3.8,2022-12-23
+141,Kapadia-Dhaliwal Kitchen,Mughlai,Mumbai,Powai,3.7,2023-03-31
+142,Chana Inc Kitchen,Chinese,Kolkata,Salt Lake,3.9,2021-02-12
+143,"Sha, Vora and Shukla Kitchen",Cafe,Mumbai,Powai,3.1,2024-01-19
+144,"Dasgupta, Bava and Issac Kitchen",Mexican,Lucknow,Gomti Nagar,4.5,2022-01-05
+145,Chand Ltd Kitchen,Italian,Kolkata,New Town,3.1,2024-11-08
+146,"Hora, Tailor and Kalita Kitchen",North Indian,Bengaluru,Indiranagar,4.4,2022-07-01
+147,Ravel Ltd Kitchen,Cafe,Delhi,Rohini,4.2,2021-10-03
+148,Kara-Baral Kitchen,Biryani,Hyderabad,Madhapur,3.7,2023-05-18
+149,Banerjee-Bose Kitchen,Street Food,Bengaluru,Koramangala,4.9,2022-11-29
+150,Tiwari Group Kitchen,Mexican,Bengaluru,Koramangala,4.5,2022-11-19
+151,Ramachandran-Chandran Kitchen,Continental,Lucknow,Aliganj,4.3,2024-10-19
+152,Tella-Ray Kitchen,Biryani,Lucknow,Gomti Nagar,4.4,2022-06-17
+153,"Vohra, Anand and Anne Kitchen",Mexican,Chennai,T. Nagar,4.1,2022-08-05
+154,Joshi Inc Kitchen,South Indian,Lucknow,Hazratganj,4.0,2023-07-01
+155,Chhabra LLC Kitchen,Biryani,Kolkata,Salt Lake,2.7,2021-09-06
+156,Choudhury-Datta Kitchen,Italian,Bengaluru,Whitefield,4.5,2024-04-25
+157,"Viswanathan, Arya and Konda Kitchen",Continental,Ahmedabad,Navrangpura,3.3,2021-12-02
+158,"Purohit, Nath and Sodhi Kitchen",Fast Food,Bengaluru,Whitefield,4.7,2021-12-20
+159,"Tank, Lalla and Mander Kitchen",Biryani,Jaipur,Vaishali Nagar,3.9,2021-01-16
+160,"Dar, Sagar and Aggarwal Kitchen",South Indian,Hyderabad,Kukatpally,3.8,2022-05-16
+161,"Kala, Ramanathan and Pillai Kitchen",Street Food,Mumbai,Andheri,4.3,2023-05-02
+162,"Pal, Desai and Bhardwaj Kitchen",Fast Food,Delhi,Dwarka,4.1,2023-10-27
+163,Mukhopadhyay PLC Kitchen,Mexican,Kolkata,Park Street,4.0,2024-08-05
+164,Dasgupta PLC Kitchen,Mughlai,Jaipur,Malviya Nagar,3.3,2024-02-11
+165,"Mangat, Chopra and Zacharia Kitchen",South Indian,Chennai,T. Nagar,3.8,2022-04-15
+166,Kara-Kashyap Kitchen,Biryani,Mumbai,Andheri,4.0,2024-04-20
+167,Wagle-Sood Kitchen,Fast Food,Lucknow,Aliganj,4.0,2021-10-12
+168,Bala-Dewan Kitchen,Chinese,Ahmedabad,Bopal,4.5,2021-11-02
+169,Hayer-Garde Kitchen,North Indian,Pune,Kothrud,3.6,2022-06-08
+170,"Dugar, Kale and Tiwari Kitchen",Street Food,Chennai,T. Nagar,3.8,2023-02-27
+171,Borah and Sons Kitchen,Cafe,Lucknow,Hazratganj,2.7,2021-10-24
+172,Maharaj-Nayak Kitchen,Biryani,Hyderabad,Gachibowli,3.5,2024-08-07
+173,Sahota-Bose Kitchen,Cafe,Bengaluru,Whitefield,2.7,2022-01-30
+174,Kumer Inc Kitchen,Desserts,Mumbai,Andheri,3.9,2022-07-27
+175,"Menon, De and Venkatesh Kitchen",North Indian,Kolkata,Park Street,4.7,2023-06-03
+176,"Reddy, Basak and Peri Kitchen",Mughlai,Lucknow,Gomti Nagar,4.7,2022-09-21
+177,"Bail, Nazareth and Khanna Kitchen",Italian,Ahmedabad,Navrangpura,4.6,2022-08-14
+178,Rana-Sangha Kitchen,South Indian,Kolkata,New Town,3.8,2024-12-09
+179,Batra-Venkataraman Kitchen,North Indian,Hyderabad,Gachibowli,4.1,2022-09-29
+180,"Char, Dada and Dave Kitchen",Mughlai,Pune,Hinjewadi,4.7,2021-06-15
+181,Badami-Basak Kitchen,Cafe,Bengaluru,Indiranagar,3.9,2023-12-03
+182,Bhakta PLC Kitchen,Cafe,Hyderabad,Gachibowli,4.2,2023-10-28
+183,Patel Group Kitchen,Street Food,Kolkata,Park Street,3.6,2021-11-16
+184,Chakrabarti-Bala Kitchen,Mughlai,Lucknow,Aliganj,4.4,2024-05-27
+185,Dube-Shah Kitchen,Fast Food,Lucknow,Hazratganj,3.6,2022-07-27
+186,Nagi Ltd Kitchen,Street Food,Jaipur,Malviya Nagar,4.5,2021-08-09
+187,Chaudhry and Sons Kitchen,Fast Food,Bengaluru,Whitefield,3.9,2021-09-09
+188,Kumar LLC Kitchen,Mexican,Jaipur,Malviya Nagar,4.7,2023-11-10
+189,Ben-Sani Kitchen,Chinese,Delhi,Rohini,3.4,2021-11-12
+190,"Goswami, Sarin and Chopra Kitchen",Street Food,Kolkata,Park Street,3.0,2022-11-18
+191,Sundaram-Samra Kitchen,Desserts,Lucknow,Aliganj,3.9,2023-12-09
+192,"Dhar, Kade and Vohra Kitchen",Cafe,Jaipur,Vaishali Nagar,4.5,2024-05-31
+193,Mannan-Baria Kitchen,North Indian,Kolkata,Park Street,3.6,2022-12-17
+194,Khurana LLC Kitchen,Cafe,Delhi,Saket,4.1,2024-08-18
+195,"Ahluwalia, Wable and Sem Kitchen",Mexican,Chennai,T. Nagar,3.5,2022-03-19
+196,Oommen LLC Kitchen,Fast Food,Ahmedabad,Navrangpura,4.4,2024-06-28
+197,Sood Ltd Kitchen,North Indian,Chennai,Velachery,4.6,2022-01-01
+198,"Wadhwa, Deshpande and Reddy Kitchen",Italian,Pune,Baner,4.0,2021-04-05
+199,Kala and Sons Kitchen,Cafe,Pune,Baner,3.1,2023-11-26
+200,"Prasad, Dash and Bera Kitchen",Street Food,Chennai,T. Nagar,4.1,2024-01-11
+201,Prabhakar Group Kitchen,Mughlai,Bengaluru,Koramangala,4.6,2024-09-15
+202,"Badami, Batta and Tripathi Kitchen",Mexican,Lucknow,Hazratganj,3.5,2024-09-08
+203,Bhattacharyya-Mann Kitchen,Street Food,Mumbai,Powai,4.4,2021-05-30
+204,Gopal-Babu Kitchen,Italian,Lucknow,Hazratganj,4.7,2023-06-27
+205,"Sethi, Kumer and Gandhi Kitchen",Chinese,Bengaluru,Whitefield,2.2,2023-10-27
+206,Salvi-Prashad Kitchen,Mexican,Chennai,Velachery,4.1,2023-05-28
+207,"Minhas, Shan and Chakraborty Kitchen",Fast Food,Pune,Hinjewadi,3.7,2021-01-28
+208,"Merchant, Dhillon and Wason Kitchen",Mexican,Chennai,Adyar,4.6,2021-03-07
+209,Rajagopalan-Kothari Kitchen,Continental,Pune,Hinjewadi,4.2,2023-09-07
+210,Narayanan PLC Kitchen,Mughlai,Jaipur,Mansarovar,4.0,2024-06-04
+211,Menon Inc Kitchen,North Indian,Bengaluru,Koramangala,4.5,2021-09-19
+212,"Mukherjee, Hayer and Gill Kitchen",Mexican,Lucknow,Gomti Nagar,4.5,2021-03-09
+213,Chokshi and Sons Kitchen,Fast Food,Kolkata,Park Street,4.7,2022-08-14
+214,Menon and Sons Kitchen,South Indian,Ahmedabad,Satellite,4.2,2022-04-04
+215,Raval-Bhakta Kitchen,Cafe,Mumbai,Powai,3.5,2024-12-07
+216,Bajaj-Solanki Kitchen,North Indian,Bengaluru,Whitefield,4.6,2024-09-14
+217,Rao Ltd Kitchen,Italian,Hyderabad,Madhapur,4.0,2023-03-27
+218,Shankar Group Kitchen,Biryani,Hyderabad,Gachibowli,4.5,2024-10-19
+219,Sathe and Sons Kitchen,Mughlai,Ahmedabad,Navrangpura,3.7,2021-12-01
+220,"Kalita, More and Kari Kitchen",Cafe,Jaipur,Vaishali Nagar,3.6,2024-12-20
+221,"Kannan, Nanda and Pathak Kitchen",Mexican,Pune,Baner,3.5,2022-10-16
+222,"Kohli, Venkatesh and Devi Kitchen",Biryani,Ahmedabad,Bopal,4.3,2022-11-28
+223,"Badal, Mane and Aggarwal Kitchen",Desserts,Bengaluru,Indiranagar,4.0,2021-03-15
+224,Reddy-Dalal Kitchen,Continental,Ahmedabad,Navrangpura,4.4,2021-09-17
+225,Saraf LLC Kitchen,Desserts,Bengaluru,Whitefield,4.5,2021-10-12
+226,Din Group Kitchen,Italian,Kolkata,Park Street,3.8,2022-12-14
+227,"Parmer, Din and Saraf Kitchen",Desserts,Hyderabad,Gachibowli,3.7,2021-10-05
+228,"Lata, Chander and Raja Kitchen",Italian,Pune,Baner,4.1,2021-05-30
+229,"Radhakrishnan, Padmanabhan and Ray Kitchen",Mughlai,Delhi,Rohini,4.5,2023-06-04
+230,"Bora, Kalita and Aurora Kitchen",Fast Food,Pune,Baner,4.8,2024-06-28
+231,"Subramaniam, Sandhu and Chaudhari Kitchen",Italian,Jaipur,Mansarovar,3.3,2021-04-13
+232,"Dhingra, Gupta and Wadhwa Kitchen",North Indian,Jaipur,Mansarovar,4.9,2023-03-30
+233,Nayar-Dara Kitchen,Mexican,Hyderabad,Kukatpally,4.5,2024-11-03
+234,Handa-Loke Kitchen,Desserts,Delhi,Rohini,3.5,2022-08-14
+235,Dixit-Khosla Kitchen,South Indian,Chennai,Adyar,3.8,2021-09-25
+236,"Mukhopadhyay, Upadhyay and Magar Kitchen",Biryani,Kolkata,Salt Lake,3.5,2021-04-27
+237,"Baria, Balan and Gala Kitchen",Italian,Mumbai,Powai,4.0,2024-09-29
+238,Kapur-Agarwal Kitchen,Continental,Ahmedabad,Bopal,4.7,2022-08-16
+239,Varkey Group Kitchen,Continental,Lucknow,Gomti Nagar,4.7,2021-06-03
+240,"Raman, Ramachandran and Bhatnagar Kitchen",Desserts,Jaipur,Vaishali Nagar,2.9,2024-06-19
+241,Dada Group Kitchen,Mughlai,Chennai,Unknown,3.1,2024-03-17
+242,"Jaggi, Borde and Bumb Kitchen",North Indian,Hyderabad,Gachibowli,3.7,2023-10-25
+243,"Hans, Natt and Bal Kitchen",Chinese,Hyderabad,Kukatpally,3.8,2021-05-04
+244,Bhatti Group Kitchen,South Indian,Ahmedabad,Satellite,4.4,2021-05-01
+245,"Bhalla, Mallick and Buch Kitchen",Street Food,Pune,Baner,2.7,2021-11-16
+246,Bora-Nagy Kitchen,South Indian,Mumbai,Powai,4.3,2021-08-22
+247,Setty Group Kitchen,Desserts,Kolkata,New Town,4.9,2023-02-17
+248,Vig and Sons Kitchen,Continental,Mumbai,Bandra,4.9,2022-07-28
+249,"Savant, Sabharwal and Dhawan Kitchen",Italian,Lucknow,Gomti Nagar,4.5,2024-01-24
+250,Pillay and Sons Kitchen,Desserts,Pune,Baner,3.1,2021-05-29
+251,"Mammen, Madan and Badal Kitchen",Mexican,Hyderabad,Madhapur,3.8,2023-11-30
+252,Sastry-Savant Kitchen,Mughlai,Bengaluru,Indiranagar,3.6,2024-09-26
+253,"Manda, Raman and Gaba Kitchen",Mughlai,Mumbai,Andheri,4.1,2021-07-10
+254,Sen and Sons Kitchen,Chinese,Lucknow,Gomti Nagar,4.9,2023-08-11
+255,"Rau, Sabharwal and De Kitchen",Mughlai,Chennai,Velachery,4.3,2023-01-14
+256,"Devan, Padmanabhan and Bahl Kitchen",Mexican,Lucknow,Hazratganj,3.9,2021-05-19
+257,"Chanda, Swamy and Som Kitchen",Fast Food,Lucknow,Gomti Nagar,2.3,2022-03-04
+258,Batta-Dyal Kitchen,Chinese,Bengaluru,Indiranagar,4.6,2024-02-26
+259,"Bhavsar, Lall and Bajaj Kitchen",Cafe,Hyderabad,Madhapur,4.3,2024-06-23
+260,Viswanathan-Walla Kitchen,Desserts,Jaipur,Mansarovar,3.9,2022-06-23
+261,Bhavsar-Hayer Kitchen,North Indian,Pune,Baner,3.4,2021-06-05
+262,Jain Group Kitchen,Street Food,Chennai,T. Nagar,2.9,2021-12-24
+263,Chakraborty and Sons Kitchen,Chinese,Chennai,T. Nagar,3.7,2024-05-17
+264,Parmar-Garg Kitchen,Italian,Ahmedabad,Satellite,4.3,2023-04-13
+265,Pai Group Kitchen,Biryani,Lucknow,Aliganj,4.6,2022-09-21
+266,Sibal PLC Kitchen,Cafe,Jaipur,Malviya Nagar,3.1,2021-01-20
+267,Shetty Inc Kitchen,Mexican,Kolkata,New Town,4.7,2024-02-18
+268,Gala Ltd Kitchen,Chinese,Chennai,T. Nagar,3.9,2022-11-11
+269,Brar PLC Kitchen,Italian,Hyderabad,Madhapur,3.1,2023-03-08
+270,Acharya Group Kitchen,Biryani,Mumbai,Bandra,3.7,2024-05-17
+271,Kanda Group Kitchen,Mexican,Ahmedabad,Navrangpura,4.7,2023-04-02
+272,Varghese Ltd Kitchen,Continental,Bengaluru,Indiranagar,3.7,2024-09-17
+273,Deo-Sibal Kitchen,Mughlai,Kolkata,Salt Lake,1.9,2023-03-29
+274,Pai-Puri Kitchen,Desserts,Pune,Kothrud,4.5,2022-05-16
+275,Gupta and Sons Kitchen,Continental,Ahmedabad,Bopal,2.8,2024-09-10
+276,Borde-Minhas Kitchen,Mexican,Lucknow,Gomti Nagar,3.3,2023-07-28
+277,Lalla-Bawa Kitchen,Desserts,Chennai,T. Nagar,3.6,2024-01-16
+278,"Ganguly, Naidu and Batta Kitchen",Cafe,Chennai,T. Nagar,4.6,2021-11-28
+279,Randhawa LLC Kitchen,Continental,Pune,Kothrud,4.2,2023-09-08
+280,"Bassi, Chandra and Sankar Kitchen",Chinese,Hyderabad,Gachibowli,4.6,2023-03-30
+281,Mane-Bera Kitchen,Biryani,Bengaluru,Whitefield,3.8,2021-06-03
+282,Seth and Sons Kitchen,Desserts,Bengaluru,Indiranagar,3.6,2022-01-07
+283,"Krishna, Chaudry and Rao Kitchen",North Indian,Ahmedabad,Bopal,4.3,2024-08-24
+284,Warrior-Chokshi Kitchen,Cafe,Lucknow,Hazratganj,3.9,2023-04-15
+285,Sheth Ltd Kitchen,Mexican,Bengaluru,Indiranagar,3.8,2024-02-06
+286,Varghese-Garde Kitchen,Chinese,Hyderabad,Kukatpally,4.7,2021-09-08
+287,Borde Inc Kitchen,Street Food,Kolkata,Salt Lake,4.2,2021-11-15
+288,Chanda Group Kitchen,Biryani,Ahmedabad,Satellite,4.5,2024-10-07
+289,"Yadav, Gopal and Chaudry Kitchen",Mexican,Ahmedabad,Satellite,4.3,2022-09-06
+290,"Hari, Lal and Venkataraman Kitchen",Fast Food,Kolkata,Park Street,4.7,2024-07-19
+291,Garg-Oak Kitchen,South Indian,Bengaluru,Indiranagar,4.1,2024-03-26
+292,"Swamy, Sarma and Kaur Kitchen",Desserts,Delhi,Dwarka,4.5,2022-05-08
+293,Kata-Zacharia Kitchen,North Indian,Pune,Baner,4.7,2024-10-19
+294,Contractor PLC Kitchen,Chinese,Bengaluru,Whitefield,3.3,2024-02-09
+295,Nagar Group Kitchen,Mexican,Hyderabad,Madhapur,4.8,2021-07-06
+296,Nigam and Sons Kitchen,Mexican,Hyderabad,Gachibowli,3.1,2021-05-20
+297,"Sengupta, Bajaj and Tailor Kitchen",North Indian,Lucknow,Aliganj,4.6,2021-07-05
+298,"Sangha, Rau and Dani Kitchen",Biryani,Hyderabad,Madhapur,3.9,2023-12-18
+299,Sridhar-Bhat Kitchen,South Indian,Lucknow,Hazratganj,4.9,2021-07-29
+300,Taneja-Keer Kitchen,Italian,Ahmedabad,Bopal,4.0,2022-02-17

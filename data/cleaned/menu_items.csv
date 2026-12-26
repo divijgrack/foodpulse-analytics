@@ -1,0 +1,1501 @@
+item_id,restaurant_id,item_name,category,price
+1,1,Cheesecake,Dessert,109.84
+2,1,Chocolate Cake,Dessert,229.2
+3,1,Brownie,Dessert,183.36
+4,1,Soft Drink,Beverage,135.43
+5,1,Ice Cream,Dessert,194.52
+6,2,Pani Puri,Starter,96.05
+7,2,Samosa,Starter,93.87
+8,2,Kathi Roll,Main Course,450.58
+9,2,Soft Drink,Beverage,152.3
+10,2,Ice Cream,Dessert,90.38
+11,3,Veg Burrito,Main Course,339.22
+12,3,Chicken Tacos,Main Course,456.43
+13,3,Nachos,Starter,257.3
+14,3,Soft Drink,Beverage,189.09
+15,3,Ice Cream,Dessert,172.56
+16,4,Hakka Noodles,Main Course,424.13
+17,4,Chilli Paneer,Starter,236.21
+18,4,Spring Rolls,Starter,164.25
+19,4,Soft Drink,Beverage,49.69
+20,4,Ice Cream,Dessert,80.93
+21,5,Chicken Korma,Main Course,568.06
+22,5,Galouti Kebab,Starter,134.06
+23,5,Roomali Roti,Main Course,465.13
+24,5,Soft Drink,Beverage,143.87
+25,5,Ice Cream,Dessert,167.92
+26,6,Grilled Sandwich,Main Course,566.75
+27,6,Club Sandwich,Main Course,499.2
+28,6,Cappuccino,Beverage,44.09
+29,6,Soft Drink,Beverage,179.8
+30,6,Ice Cream,Dessert,191.54
+31,7,Grilled Chicken,Main Course,323.51
+32,7,Caesar Salad,Starter,276.26
+33,7,Fish and Chips,Main Course,493.03
+34,7,Soft Drink,Beverage,95.91
+35,7,Ice Cream,Dessert,296.27
+36,8,Butter Chicken,Main Course,474.35
+37,8,Dal Makhani,Main Course,452.89
+38,8,Paneer Tikka,Starter,98.87
+39,8,Soft Drink,Beverage,90.28
+40,8,Ice Cream,Dessert,178.33
+41,9,Chicken Korma,Main Course,465.31
+42,9,Galouti Kebab,Starter,218.45
+43,9,Roomali Roti,Main Course,531.52
+44,9,Soft Drink,Beverage,87.26
+45,9,Ice Cream,Dessert,234.47
+46,10,Hakka Noodles,Main Course,558.3
+47,10,Chilli Paneer,Starter,286.56
+48,10,Spring Rolls,Starter,288.13
+49,10,Soft Drink,Beverage,199.93
+50,10,Ice Cream,Dessert,98.52
+51,11,Hakka Noodles,Main Course,498.6
+52,11,Chilli Paneer,Starter,341.54
+53,11,Spring Rolls,Starter,234.89
+54,11,Soft Drink,Beverage,79.12
+55,11,Ice Cream,Dessert,299.73
+56,12,Pani Puri,Starter,127.16
+57,12,Samosa,Starter,170.6
+58,12,Kathi Roll,Main Course,236.03
+59,12,Soft Drink,Beverage,123.61
+60,12,Ice Cream,Dessert,172.15
+61,13,Hakka Noodles,Main Course,395.62
+62,13,Chilli Paneer,Starter,330.56
+63,13,Spring Rolls,Starter,209.15
+64,13,Soft Drink,Beverage,132.63
+65,13,Ice Cream,Dessert,275.07
+66,14,Pani Puri,Starter,300.79
+67,14,Samosa,Starter,144.72
+68,14,Kathi Roll,Main Course,156.46
+69,14,Soft Drink,Beverage,153.31
+70,14,Ice Cream,Dessert,265.87
+71,15,Grilled Chicken,Main Course,426.43
+72,15,Caesar Salad,Starter,137.02
+73,15,Fish and Chips,Main Course,520.68
+74,15,Soft Drink,Beverage,160.52
+75,15,Ice Cream,Dessert,204.31
+76,16,Pani Puri,Starter,313.1
+77,16,Samosa,Starter,291.75
+78,16,Kathi Roll,Main Course,483.98
+79,16,Soft Drink,Beverage,159.66
+80,16,Ice Cream,Dessert,225.68
+81,17,Hakka Noodles,Main Course,412.58
+82,17,Chilli Paneer,Starter,205.26
+83,17,Spring Rolls,Starter,271.59
+84,17,Soft Drink,Beverage,149.89
+85,17,Ice Cream,Dessert,187.8
+86,18,Masala Dosa,Main Course,213.33
+87,18,Idli Sambar,Main Course,500.96
+88,18,Medu Vada,Starter,254.42
+89,18,Soft Drink,Beverage,101.6
+90,18,Ice Cream,Dessert,158.39
+91,19,Chicken Korma,Main Course,273.36
+92,19,Galouti Kebab,Starter,339.72
+93,19,Roomali Roti,Main Course,580.1
+94,19,Soft Drink,Beverage,140.99
+95,19,Ice Cream,Dessert,168.36
+96,20,Grilled Sandwich,Main Course,518.41
+97,20,Club Sandwich,Main Course,413.86
+98,20,Cappuccino,Beverage,215.65
+99,20,Soft Drink,Beverage,49.92
+100,20,Ice Cream,Dessert,87.54
+101,21,Pani Puri,Starter,233.52
+102,21,Samosa,Starter,134.89
+103,21,Kathi Roll,Main Course,452.15
+104,21,Soft Drink,Beverage,180.66
+105,21,Ice Cream,Dessert,110.38
+106,22,Chicken Korma,Main Course,370.3
+107,22,Galouti Kebab,Starter,265.94
+108,22,Roomali Roti,Main Course,566.93
+109,22,Soft Drink,Beverage,129.34
+110,22,Ice Cream,Dessert,125.35
+111,23,Hakka Noodles,Main Course,442.9
+112,23,Chilli Paneer,Starter,202.72
+113,23,Spring Rolls,Starter,288.42
+114,23,Soft Drink,Beverage,140.0
+115,23,Ice Cream,Dessert,141.47
+116,24,Grilled Chicken,Main Course,527.2
+117,24,Caesar Salad,Starter,219.79
+118,24,Fish and Chips,Main Course,238.77
+119,24,Soft Drink,Beverage,141.35
+120,24,Ice Cream,Dessert,288.63
+121,25,Veg Burrito,Main Course,502.76
+122,25,Chicken Tacos,Main Course,299.4
+123,25,Nachos,Starter,271.94
+124,25,Soft Drink,Beverage,90.87
+125,25,Ice Cream,Dessert,199.39
+126,26,Veg Burger,Main Course,413.3
+127,26,Chicken Burger,Main Course,273.7
+128,26,French Fries,Starter,173.93
+129,26,Soft Drink,Beverage,209.59
+130,26,Ice Cream,Dessert,135.13
+131,27,Cheesecake,Dessert,256.23
+132,27,Chocolate Cake,Dessert,226.82
+133,27,Brownie,Dessert,197.18
+134,27,Soft Drink,Beverage,64.75
+135,27,Ice Cream,Dessert,125.01
+136,28,Grilled Chicken,Main Course,239.49
+137,28,Caesar Salad,Starter,238.43
+138,28,Fish and Chips,Main Course,636.69
+139,28,Soft Drink,Beverage,197.9
+140,28,Ice Cream,Dessert,85.56
+141,29,Chicken Korma,Main Course,286.86
+142,29,Galouti Kebab,Starter,122.46
+143,29,Roomali Roti,Main Course,637.84
+144,29,Soft Drink,Beverage,82.41
+145,29,Ice Cream,Dessert,124.29
+146,30,Masala Dosa,Main Course,460.44
+147,30,Idli Sambar,Main Course,428.09
+148,30,Medu Vada,Starter,140.98
+149,30,Soft Drink,Beverage,160.67
+150,30,Ice Cream,Dessert,101.34
+151,31,Veg Burger,Main Course,159.68
+152,31,Chicken Burger,Main Course,191.21
+153,31,French Fries,Starter,178.51
+154,31,Soft Drink,Beverage,215.5
+155,31,Ice Cream,Dessert,200.39
+156,32,Chicken Korma,Main Course,527.36
+157,32,Galouti Kebab,Starter,166.8
+158,32,Roomali Roti,Main Course,509.67
+159,32,Soft Drink,Beverage,213.91
+160,32,Ice Cream,Dessert,158.71
+161,33,Pani Puri,Starter,349.75
+162,33,Samosa,Starter,252.37
+163,33,Kathi Roll,Main Course,524.3
+164,33,Soft Drink,Beverage,85.39
+165,33,Ice Cream,Dessert,221.48
+166,34,Pani Puri,Starter,217.97
+167,34,Samosa,Starter,338.23
+168,34,Kathi Roll,Main Course,602.34
+169,34,Soft Drink,Beverage,111.4
+170,34,Ice Cream,Dessert,288.31
+171,35,Chicken Korma,Main Course,592.41
+172,35,Galouti Kebab,Starter,239.4
+173,35,Roomali Roti,Main Course,191.06
+174,35,Soft Drink,Beverage,68.94
+175,35,Ice Cream,Dessert,96.91
+176,36,Chicken Biryani,Main Course,204.0
+177,36,Egg Biryani,Main Course,638.48
+178,36,Paneer Biryani,Main Course,256.08
+179,36,Soft Drink,Beverage,164.35
+180,36,Ice Cream,Dessert,220.04
+181,37,Chicken Korma,Main Course,465.57
+182,37,Galouti Kebab,Starter,135.81
+183,37,Roomali Roti,Main Course,439.67
+184,37,Soft Drink,Beverage,152.6
+185,37,Ice Cream,Dessert,205.49
+186,38,Veg Burger,Main Course,243.08
+187,38,Chicken Burger,Main Course,511.53
+188,38,French Fries,Starter,99.78
+189,38,Soft Drink,Beverage,146.42
+190,38,Ice Cream,Dessert,175.98
+191,39,Veg Burger,Main Course,275.14
+192,39,Chicken Burger,Main Course,553.69
+193,39,French Fries,Starter,127.49
+194,39,Soft Drink,Beverage,207.94
+195,39,Ice Cream,Dessert,274.6
+196,40,Grilled Sandwich,Main Course,330.29
+197,40,Club Sandwich,Main Course,302.58
+198,40,Cappuccino,Beverage,64.75
+199,40,Soft Drink,Beverage,204.94
+200,40,Ice Cream,Dessert,218.06
+201,41,Grilled Sandwich,Main Course,165.89
+202,41,Club Sandwich,Main Course,405.5
+203,41,Cappuccino,Beverage,55.44
+204,41,Soft Drink,Beverage,143.28
+205,41,Ice Cream,Dessert,191.97
+206,42,Grilled Chicken,Main Course,191.42
+207,42,Caesar Salad,Starter,300.28
+208,42,Fish and Chips,Main Course,281.16
+209,42,Soft Drink,Beverage,137.47
+210,42,Ice Cream,Dessert,220.59
+211,43,Margherita Pizza,Main Course,631.15
+212,43,Penne Alfredo,Main Course,396.91
+213,43,Garlic Bread,Starter,327.68
+214,43,Soft Drink,Beverage,103.87
+215,43,Ice Cream,Dessert,268.64
+216,44,Hakka Noodles,Main Course,267.91
+217,44,Chilli Paneer,Starter,271.02
+218,44,Spring Rolls,Starter,103.93
+219,44,Soft Drink,Beverage,217.49
+220,44,Ice Cream,Dessert,289.87
+221,45,Pani Puri,Starter,199.4
+222,45,Samosa,Starter,221.46
+223,45,Kathi Roll,Main Course,448.89
+224,45,Soft Drink,Beverage,89.51
+225,45,Ice Cream,Dessert,228.38
+226,46,Grilled Chicken,Main Course,499.28
+227,46,Caesar Salad,Starter,221.77
+228,46,Fish and Chips,Main Course,223.87
+229,46,Soft Drink,Beverage,205.45
+230,46,Ice Cream,Dessert,105.31
+231,47,Veg Burger,Main Course,464.59
+232,47,Chicken Burger,Main Course,201.54
+233,47,French Fries,Starter,119.45
+234,47,Soft Drink,Beverage,43.7
+235,47,Ice Cream,Dessert,159.94
+236,48,Chicken Biryani,Main Course,469.79
+237,48,Egg Biryani,Main Course,410.77
+238,48,Paneer Biryani,Main Course,487.27
+239,48,Soft Drink,Beverage,161.5
+240,48,Ice Cream,Dessert,110.84
+241,49,Chicken Biryani,Main Course,178.67
+242,49,Egg Biryani,Main Course,462.68
+243,49,Paneer Biryani,Main Course,476.61
+244,49,Soft Drink,Beverage,140.21
+245,49,Ice Cream,Dessert,134.07
+246,50,Chicken Korma,Main Course,555.38
+247,50,Galouti Kebab,Starter,100.44
+248,50,Roomali Roti,Main Course,466.16
+249,50,Soft Drink,Beverage,61.67
+250,50,Ice Cream,Dessert,223.98
+251,51,Butter Chicken,Main Course,358.86
+252,51,Dal Makhani,Main Course,509.05
+253,51,Paneer Tikka,Starter,94.09
+254,51,Soft Drink,Beverage,139.91
+255,51,Ice Cream,Dessert,111.87
+256,52,Grilled Sandwich,Main Course,491.19
+257,52,Club Sandwich,Main Course,209.98
+258,52,Cappuccino,Beverage,53.24
+259,52,Soft Drink,Beverage,168.36
+260,52,Ice Cream,Dessert,93.98
+261,53,Margherita Pizza,Main Course,262.27
+262,53,Penne Alfredo,Main Course,562.37
+263,53,Garlic Bread,Starter,298.62
+264,53,Soft Drink,Beverage,193.74
+265,53,Ice Cream,Dessert,151.74
+266,54,Margherita Pizza,Main Course,414.02
+267,54,Penne Alfredo,Main Course,536.67
+268,54,Garlic Bread,Starter,116.99
+269,54,Soft Drink,Beverage,170.39
+270,54,Ice Cream,Dessert,101.45
+271,55,Grilled Sandwich,Main Course,606.63
+272,55,Club Sandwich,Main Course,468.66
+273,55,Cappuccino,Beverage,128.79
+274,55,Soft Drink,Beverage,127.25
+275,55,Ice Cream,Dessert,119.9
+276,56,Grilled Chicken,Main Course,322.96
+277,56,Caesar Salad,Starter,276.32
+278,56,Fish and Chips,Main Course,420.47
+279,56,Soft Drink,Beverage,135.28
+280,56,Ice Cream,Dessert,122.95
+281,57,Hakka Noodles,Main Course,495.18
+282,57,Chilli Paneer,Starter,185.85
+283,57,Spring Rolls,Starter,129.34
+284,57,Soft Drink,Beverage,209.88
+285,57,Ice Cream,Dessert,191.5
+286,58,Veg Burrito,Main Course,414.02
+287,58,Chicken Tacos,Main Course,640.69
+288,58,Nachos,Starter,178.93
+289,58,Soft Drink,Beverage,209.74
+290,58,Ice Cream,Dessert,232.88
+291,59,Grilled Sandwich,Main Course,466.55
+292,59,Club Sandwich,Main Course,267.21
+293,59,Cappuccino,Beverage,49.32
+294,59,Soft Drink,Beverage,118.8
+295,59,Ice Cream,Dessert,82.24
+296,60,Grilled Chicken,Main Course,185.5
+297,60,Caesar Salad,Starter,240.74
+298,60,Fish and Chips,Main Course,512.24
+299,60,Soft Drink,Beverage,70.23
+300,60,Ice Cream,Dessert,241.15
+301,61,Chicken Biryani,Main Course,624.86
+302,61,Egg Biryani,Main Course,521.59
+303,61,Paneer Biryani,Main Course,542.36
+304,61,Soft Drink,Beverage,166.13
+305,61,Ice Cream,Dessert,129.44
+306,62,Grilled Chicken,Main Course,330.44
+307,62,Caesar Salad,Starter,336.3
+308,62,Fish and Chips,Main Course,480.61
+309,62,Soft Drink,Beverage,182.02
+310,62,Ice Cream,Dessert,293.11
+311,63,Veg Burger,Main Course,265.72
+312,63,Chicken Burger,Main Course,310.84
+313,63,French Fries,Starter,254.1
+314,63,Soft Drink,Beverage,44.38
+315,63,Ice Cream,Dessert,205.67
+316,64,Cheesecake,Dessert,257.91
+317,64,Chocolate Cake,Dessert,214.3
+318,64,Brownie,Dessert,144.99
+319,64,Soft Drink,Beverage,170.34
+320,64,Ice Cream,Dessert,112.13
+321,65,Grilled Sandwich,Main Course,597.39
+322,65,Club Sandwich,Main Course,200.46
+323,65,Cappuccino,Beverage,195.43
+324,65,Soft Drink,Beverage,129.61
+325,65,Ice Cream,Dessert,174.3
+326,66,Chicken Korma,Main Course,400.33
+327,66,Galouti Kebab,Starter,134.06
+328,66,Roomali Roti,Main Course,378.84
+329,66,Soft Drink,Beverage,192.95
+330,66,Ice Cream,Dessert,256.21
+331,67,Grilled Sandwich,Main Course,231.52
+332,67,Club Sandwich,Main Course,486.71
+333,67,Cappuccino,Beverage,194.23
+334,67,Soft Drink,Beverage,187.56
+335,67,Ice Cream,Dessert,173.64
+336,68,Veg Burrito,Main Course,174.05
+337,68,Chicken Tacos,Main Course,615.58
+338,68,Nachos,Starter,186.89
+339,68,Soft Drink,Beverage,104.98
+340,68,Ice Cream,Dessert,247.09
+341,69,Pani Puri,Starter,151.27
+342,69,Samosa,Starter,305.38
+343,69,Kathi Roll,Main Course,188.03
+344,69,Soft Drink,Beverage,173.33
+345,69,Ice Cream,Dessert,292.47
+346,70,Butter Chicken,Main Course,647.88
+347,70,Dal Makhani,Main Course,611.9
+348,70,Paneer Tikka,Starter,315.11
+349,70,Soft Drink,Beverage,90.2
+350,70,Ice Cream,Dessert,292.66
+351,71,Cheesecake,Dessert,284.14
+352,71,Chocolate Cake,Dessert,197.56
+353,71,Brownie,Dessert,168.46
+354,71,Soft Drink,Beverage,59.67
+355,71,Ice Cream,Dessert,209.94
+356,72,Veg Burrito,Main Course,500.27
+357,72,Chicken Tacos,Main Course,352.0
+358,72,Nachos,Starter,189.63
+359,72,Soft Drink,Beverage,143.2
+360,72,Ice Cream,Dessert,86.11
+361,73,Cheesecake,Dessert,290.73
+362,73,Chocolate Cake,Dessert,143.78
+363,73,Brownie,Dessert,111.0
+364,73,Soft Drink,Beverage,40.99
+365,73,Ice Cream,Dessert,268.52
+366,74,Chicken Korma,Main Course,581.6
+367,74,Galouti Kebab,Starter,105.73
+368,74,Roomali Roti,Main Course,226.12
+369,74,Soft Drink,Beverage,120.62
+370,74,Ice Cream,Dessert,120.85
+371,75,Chicken Biryani,Main Course,517.91
+372,75,Egg Biryani,Main Course,179.02
+373,75,Paneer Biryani,Main Course,424.85
+374,75,Soft Drink,Beverage,108.9
+375,75,Ice Cream,Dessert,182.29
+376,76,Cheesecake,Dessert,173.45
+377,76,Chocolate Cake,Dessert,113.7
+378,76,Brownie,Dessert,128.46
+379,76,Soft Drink,Beverage,51.67
+380,76,Ice Cream,Dessert,105.36
+381,77,Veg Burger,Main Course,638.95
+382,77,Chicken Burger,Main Course,289.89
+383,77,French Fries,Starter,162.9
+384,77,Soft Drink,Beverage,62.88
+385,77,Ice Cream,Dessert,246.14
+386,78,Chicken Biryani,Main Course,612.07
+387,78,Egg Biryani,Main Course,544.88
+388,78,Paneer Biryani,Main Course,456.31
+389,78,Soft Drink,Beverage,186.38
+390,78,Ice Cream,Dessert,168.93
+391,79,Chicken Biryani,Main Course,579.75
+392,79,Egg Biryani,Main Course,549.26
+393,79,Paneer Biryani,Main Course,150.86
+394,79,Soft Drink,Beverage,127.8
+395,79,Ice Cream,Dessert,138.22
+396,80,Chicken Biryani,Main Course,193.12
+397,80,Egg Biryani,Main Course,573.1
+398,80,Paneer Biryani,Main Course,153.97
+399,80,Soft Drink,Beverage,171.43
+400,80,Ice Cream,Dessert,297.4
+401,81,Butter Chicken,Main Course,391.01
+402,81,Dal Makhani,Main Course,335.62
+403,81,Paneer Tikka,Starter,243.57
+404,81,Soft Drink,Beverage,184.85
+405,81,Ice Cream,Dessert,132.86
+406,82,Butter Chicken,Main Course,275.35
+407,82,Dal Makhani,Main Course,453.59
+408,82,Paneer Tikka,Starter,333.77
+409,82,Soft Drink,Beverage,93.72
+410,82,Ice Cream,Dessert,162.89
+411,83,Butter Chicken,Main Course,646.67
+412,83,Dal Makhani,Main Course,238.11
+413,83,Paneer Tikka,Starter,100.78
+414,83,Soft Drink,Beverage,146.16
+415,83,Ice Cream,Dessert,85.34
+416,84,Chicken Korma,Main Course,240.22
+417,84,Galouti Kebab,Starter,248.0
+418,84,Roomali Roti,Main Course,479.76
+419,84,Soft Drink,Beverage,131.88
+420,84,Ice Cream,Dessert,164.42
+421,85,Grilled Sandwich,Main Course,438.1
+422,85,Club Sandwich,Main Course,471.69
+423,85,Cappuccino,Beverage,184.63
+424,85,Soft Drink,Beverage,182.7
+425,85,Ice Cream,Dessert,226.26
+426,86,Chicken Biryani,Main Course,597.12
+427,86,Egg Biryani,Main Course,569.01
+428,86,Paneer Biryani,Main Course,216.62
+429,86,Soft Drink,Beverage,212.2
+430,86,Ice Cream,Dessert,276.18
+431,87,Grilled Chicken,Main Course,310.46
+432,87,Caesar Salad,Starter,85.45
+433,87,Fish and Chips,Main Course,451.99
+434,87,Soft Drink,Beverage,118.92
+435,87,Ice Cream,Dessert,244.9
+436,88,Hakka Noodles,Main Course,412.3
+437,88,Chilli Paneer,Starter,100.65
+438,88,Spring Rolls,Starter,146.07
+439,88,Soft Drink,Beverage,198.85
+440,88,Ice Cream,Dessert,88.29
+441,89,Chicken Biryani,Main Course,518.33
+442,89,Egg Biryani,Main Course,295.97
+443,89,Paneer Biryani,Main Course,376.32
+444,89,Soft Drink,Beverage,135.58
+445,89,Ice Cream,Dessert,135.02
+446,90,Hakka Noodles,Main Course,475.98
+447,90,Chilli Paneer,Starter,267.23
+448,90,Spring Rolls,Starter,102.97
+449,90,Soft Drink,Beverage,107.31
+450,90,Ice Cream,Dessert,243.76
+451,91,Margherita Pizza,Main Course,510.82
+452,91,Penne Alfredo,Main Course,422.3
+453,91,Garlic Bread,Starter,289.97
+454,91,Soft Drink,Beverage,59.38
+455,91,Ice Cream,Dessert,106.01
+456,92,Veg Burger,Main Course,478.74
+457,92,Chicken Burger,Main Course,496.67
+458,92,French Fries,Starter,299.92
+459,92,Soft Drink,Beverage,72.59
+460,92,Ice Cream,Dessert,193.69
+461,93,Margherita Pizza,Main Course,480.42
+462,93,Penne Alfredo,Main Course,261.85
+463,93,Garlic Bread,Starter,219.57
+464,93,Soft Drink,Beverage,154.92
+465,93,Ice Cream,Dessert,127.18
+466,94,Margherita Pizza,Main Course,337.78
+467,94,Penne Alfredo,Main Course,258.17
+468,94,Garlic Bread,Starter,323.79
+469,94,Soft Drink,Beverage,82.62
+470,94,Ice Cream,Dessert,106.58
+471,95,Cheesecake,Dessert,87.73
+472,95,Chocolate Cake,Dessert,89.89
+473,95,Brownie,Dessert,122.15
+474,95,Soft Drink,Beverage,149.48
+475,95,Ice Cream,Dessert,83.88
+476,96,Pani Puri,Starter,157.42
+477,96,Samosa,Starter,95.71
+478,96,Kathi Roll,Main Course,351.83
+479,96,Soft Drink,Beverage,48.74
+480,96,Ice Cream,Dessert,213.66
+481,97,Hakka Noodles,Main Course,494.21
+482,97,Chilli Paneer,Starter,277.46
+483,97,Spring Rolls,Starter,140.57
+484,97,Soft Drink,Beverage,196.33
+485,97,Ice Cream,Dessert,231.86
+486,98,Masala Dosa,Main Course,178.33
+487,98,Idli Sambar,Main Course,370.38
+488,98,Medu Vada,Starter,287.29
+489,98,Soft Drink,Beverage,95.96
+490,98,Ice Cream,Dessert,163.94
+491,99,Hakka Noodles,Main Course,464.8
+492,99,Chilli Paneer,Starter,94.98
+493,99,Spring Rolls,Starter,341.07
+494,99,Soft Drink,Beverage,71.41
+495,99,Ice Cream,Dessert,85.87
+496,100,Grilled Sandwich,Main Course,152.66
+497,100,Club Sandwich,Main Course,349.78
+498,100,Cappuccino,Beverage,199.17
+499,100,Soft Drink,Beverage,187.56
+500,100,Ice Cream,Dessert,280.65
+501,101,Grilled Chicken,Main Course,416.89
+502,101,Caesar Salad,Starter,201.16
+503,101,Fish and Chips,Main Course,342.93
+504,101,Soft Drink,Beverage,48.36
+505,101,Ice Cream,Dessert,280.09
+506,102,Masala Dosa,Main Course,398.09
+507,102,Idli Sambar,Main Course,377.53
+508,102,Medu Vada,Starter,219.1
+509,102,Soft Drink,Beverage,182.95
+510,102,Ice Cream,Dessert,129.38
+511,103,Butter Chicken,Main Course,504.95
+512,103,Dal Makhani,Main Course,505.38
+513,103,Paneer Tikka,Starter,309.38
+514,103,Soft Drink,Beverage,41.56
+515,103,Ice Cream,Dessert,117.49
+516,104,Grilled Sandwich,Main Course,385.52
+517,104,Club Sandwich,Main Course,575.27
+518,104,Cappuccino,Beverage,213.72
+519,104,Soft Drink,Beverage,147.08
+520,104,Ice Cream,Dessert,126.67
+521,105,Grilled Chicken,Main Course,242.29
+522,105,Caesar Salad,Starter,252.65
+523,105,Fish and Chips,Main Course,255.03
+524,105,Soft Drink,Beverage,139.56
+525,105,Ice Cream,Dessert,263.66
+526,106,Grilled Sandwich,Main Course,344.91
+527,106,Club Sandwich,Main Course,339.24
+528,106,Cappuccino,Beverage,46.51
+529,106,Soft Drink,Beverage,85.74
+530,106,Ice Cream,Dessert,233.6
+531,107,Grilled Chicken,Main Course,330.2
+532,107,Caesar Salad,Starter,122.74
+533,107,Fish and Chips,Main Course,202.88
+534,107,Soft Drink,Beverage,57.11
+535,107,Ice Cream,Dessert,225.01
+536,108,Veg Burger,Main Course,456.31
+537,108,Chicken Burger,Main Course,409.26
+538,108,French Fries,Starter,215.09
+539,108,Soft Drink,Beverage,67.56
+540,108,Ice Cream,Dessert,190.13
+541,109,Butter Chicken,Main Course,179.97
+542,109,Dal Makhani,Main Course,612.93
+543,109,Paneer Tikka,Starter,95.67
+544,109,Soft Drink,Beverage,116.24
+545,109,Ice Cream,Dessert,80.13
+546,110,Chicken Korma,Main Course,543.08
+547,110,Galouti Kebab,Starter,124.87
+548,110,Roomali Roti,Main Course,612.46
+549,110,Soft Drink,Beverage,47.92
+550,110,Ice Cream,Dessert,260.57
+551,111,Pani Puri,Starter,257.29
+552,111,Samosa,Starter,147.43
+553,111,Kathi Roll,Main Course,251.21
+554,111,Soft Drink,Beverage,104.38
+555,111,Ice Cream,Dessert,262.25
+556,112,Grilled Sandwich,Main Course,580.98
+557,112,Club Sandwich,Main Course,237.64
+558,112,Cappuccino,Beverage,103.62
+559,112,Soft Drink,Beverage,82.75
+560,112,Ice Cream,Dessert,106.98
+561,113,Hakka Noodles,Main Course,473.22
+562,113,Chilli Paneer,Starter,173.39
+563,113,Spring Rolls,Starter,140.85
+564,113,Soft Drink,Beverage,195.88
+565,113,Ice Cream,Dessert,244.63
+566,114,Hakka Noodles,Main Course,536.88
+567,114,Chilli Paneer,Starter,90.58
+568,114,Spring Rolls,Starter,327.09
+569,114,Soft Drink,Beverage,143.45
+570,114,Ice Cream,Dessert,190.84
+571,115,Veg Burger,Main Course,155.29
+572,115,Chicken Burger,Main Course,598.83
+573,115,French Fries,Starter,226.85
+574,115,Soft Drink,Beverage,188.53
+575,115,Ice Cream,Dessert,224.21
+576,116,Chicken Korma,Main Course,548.35
+577,116,Galouti Kebab,Starter,267.09
+578,116,Roomali Roti,Main Course,610.48
+579,116,Soft Drink,Beverage,80.59
+580,116,Ice Cream,Dessert,124.46
+581,117,Grilled Sandwich,Main Course,506.27
+582,117,Club Sandwich,Main Course,400.7
+583,117,Cappuccino,Beverage,147.85
+584,117,Soft Drink,Beverage,167.54
+585,117,Ice Cream,Dessert,200.43
+586,118,Chicken Biryani,Main Course,543.85
+587,118,Egg Biryani,Main Course,309.43
+588,118,Paneer Biryani,Main Course,579.5
+589,118,Soft Drink,Beverage,59.38
+590,118,Ice Cream,Dessert,219.48
+591,119,Chicken Biryani,Main Course,595.07
+592,119,Egg Biryani,Main Course,276.35
+593,119,Paneer Biryani,Main Course,313.42
+594,119,Soft Drink,Beverage,94.98
+595,119,Ice Cream,Dessert,204.14
+596,120,Veg Burger,Main Course,356.44
+597,120,Chicken Burger,Main Course,203.98
+598,120,French Fries,Starter,320.65
+599,120,Soft Drink,Beverage,76.84
+600,120,Ice Cream,Dessert,197.5
+601,121,Butter Chicken,Main Course,447.4
+602,121,Dal Makhani,Main Course,170.38
+603,121,Paneer Tikka,Starter,105.84
+604,121,Soft Drink,Beverage,214.9
+605,121,Ice Cream,Dessert,226.19
+606,122,Chicken Korma,Main Course,166.78
+607,122,Galouti Kebab,Starter,294.43
+608,122,Roomali Roti,Main Course,404.27
+609,122,Soft Drink,Beverage,53.54
+610,122,Ice Cream,Dessert,229.77
+611,123,Chicken Biryani,Main Course,399.68
+612,123,Egg Biryani,Main Course,252.46
+613,123,Paneer Biryani,Main Course,588.85
+614,123,Soft Drink,Beverage,92.45
+615,123,Ice Cream,Dessert,142.6
+616,124,Pani Puri,Starter,153.65
+617,124,Samosa,Starter,287.21
+618,124,Kathi Roll,Main Course,503.06
+619,124,Soft Drink,Beverage,202.57
+620,124,Ice Cream,Dessert,130.45
+621,125,Cheesecake,Dessert,253.0
+622,125,Chocolate Cake,Dessert,206.07
+623,125,Brownie,Dessert,147.91
+624,125,Soft Drink,Beverage,46.38
+625,125,Ice Cream,Dessert,260.17
+626,126,Chicken Korma,Main Course,270.54
+627,126,Galouti Kebab,Starter,250.57
+628,126,Roomali Roti,Main Course,424.43
+629,126,Soft Drink,Beverage,40.8
+630,126,Ice Cream,Dessert,298.76
+631,127,Margherita Pizza,Main Course,557.16
+632,127,Penne Alfredo,Main Course,393.24
+633,127,Garlic Bread,Starter,263.69
+634,127,Soft Drink,Beverage,125.79
+635,127,Ice Cream,Dessert,243.81
+636,128,Hakka Noodles,Main Course,217.16
+637,128,Chilli Paneer,Starter,200.51
+638,128,Spring Rolls,Starter,170.6
+639,128,Soft Drink,Beverage,122.74
+640,128,Ice Cream,Dessert,179.1
+641,129,Hakka Noodles,Main Course,221.55
+642,129,Chilli Paneer,Starter,343.65
+643,129,Spring Rolls,Starter,84.18
+644,129,Soft Drink,Beverage,41.81
+645,129,Ice Cream,Dessert,162.16
+646,130,Margherita Pizza,Main Course,460.19
+647,130,Penne Alfredo,Main Course,239.83
+648,130,Garlic Bread,Starter,223.96
+649,130,Soft Drink,Beverage,170.1
+650,130,Ice Cream,Dessert,100.69
+651,131,Pani Puri,Starter,345.79
+652,131,Samosa,Starter,170.91
+653,131,Kathi Roll,Main Course,471.21
+654,131,Soft Drink,Beverage,59.93
+655,131,Ice Cream,Dessert,236.09
+656,132,Butter Chicken,Main Course,570.23
+657,132,Dal Makhani,Main Course,202.64
+658,132,Paneer Tikka,Starter,113.98
+659,132,Soft Drink,Beverage,90.59
+660,132,Ice Cream,Dessert,82.63
+661,133,Butter Chicken,Main Course,643.03
+662,133,Dal Makhani,Main Course,449.19
+663,133,Paneer Tikka,Starter,244.05
+664,133,Soft Drink,Beverage,212.61
+665,133,Ice Cream,Dessert,263.05
+666,134,Grilled Sandwich,Main Course,557.12
+667,134,Club Sandwich,Main Course,319.75
+668,134,Cappuccino,Beverage,100.28
+669,134,Soft Drink,Beverage,92.51
+670,134,Ice Cream,Dessert,156.27
+671,135,Hakka Noodles,Main Course,334.75
+672,135,Chilli Paneer,Starter,117.8
+673,135,Spring Rolls,Starter,176.11
+674,135,Soft Drink,Beverage,120.41
+675,135,Ice Cream,Dessert,148.06
+676,136,Pani Puri,Starter,124.64
+677,136,Samosa,Starter,180.82
+678,136,Kathi Roll,Main Course,390.45
+679,136,Soft Drink,Beverage,169.73
+680,136,Ice Cream,Dessert,236.47
+681,137,Pani Puri,Starter,134.73
+682,137,Samosa,Starter,89.9
+683,137,Kathi Roll,Main Course,301.9
+684,137,Soft Drink,Beverage,68.28
+685,137,Ice Cream,Dessert,167.07
+686,138,Pani Puri,Starter,344.42
+687,138,Samosa,Starter,128.89
+688,138,Kathi Roll,Main Course,309.44
+689,138,Soft Drink,Beverage,170.52
+690,138,Ice Cream,Dessert,192.02
+691,139,Chicken Korma,Main Course,171.96
+692,139,Galouti Kebab,Starter,123.66
+693,139,Roomali Roti,Main Course,617.62
+694,139,Soft Drink,Beverage,58.57
+695,139,Ice Cream,Dessert,219.72
+696,140,Chicken Korma,Main Course,546.16
+697,140,Galouti Kebab,Starter,151.67
+698,140,Roomali Roti,Main Course,512.54
+699,140,Soft Drink,Beverage,70.58
+700,140,Ice Cream,Dessert,142.65
+701,141,Chicken Korma,Main Course,305.91
+702,141,Galouti Kebab,Starter,349.04
+703,141,Roomali Roti,Main Course,257.29
+704,141,Soft Drink,Beverage,63.26
+705,141,Ice Cream,Dessert,283.65
+706,142,Hakka Noodles,Main Course,230.97
+707,142,Chilli Paneer,Starter,317.41
+708,142,Spring Rolls,Starter,255.62
+709,142,Soft Drink,Beverage,143.84
+710,142,Ice Cream,Dessert,245.29
+711,143,Grilled Sandwich,Main Course,513.0
+712,143,Club Sandwich,Main Course,205.26
+713,143,Cappuccino,Beverage,219.9
+714,143,Soft Drink,Beverage,209.54
+715,143,Ice Cream,Dessert,277.25
+716,144,Veg Burrito,Main Course,461.14
+717,144,Chicken Tacos,Main Course,411.4
+718,144,Nachos,Starter,224.8
+719,144,Soft Drink,Beverage,42.69
+720,144,Ice Cream,Dessert,189.88
+721,145,Margherita Pizza,Main Course,461.88
+722,145,Penne Alfredo,Main Course,479.35
+723,145,Garlic Bread,Starter,169.68
+724,145,Soft Drink,Beverage,124.83
+725,145,Ice Cream,Dessert,219.99
+726,146,Butter Chicken,Main Course,364.15
+727,146,Dal Makhani,Main Course,631.07
+728,146,Paneer Tikka,Starter,270.47
+729,146,Soft Drink,Beverage,40.23
+730,146,Ice Cream,Dessert,85.12
+731,147,Grilled Sandwich,Main Course,495.15
+732,147,Club Sandwich,Main Course,356.32
+733,147,Cappuccino,Beverage,191.1
+734,147,Soft Drink,Beverage,71.14
+735,147,Ice Cream,Dessert,83.04
+736,148,Chicken Biryani,Main Course,344.04
+737,148,Egg Biryani,Main Course,518.03
+738,148,Paneer Biryani,Main Course,635.86
+739,148,Soft Drink,Beverage,199.06
+740,148,Ice Cream,Dessert,186.5
+741,149,Pani Puri,Starter,299.46
+742,149,Samosa,Starter,98.99
+743,149,Kathi Roll,Main Course,436.14
+744,149,Soft Drink,Beverage,206.37
+745,149,Ice Cream,Dessert,167.2
+746,150,Veg Burrito,Main Course,630.05
+747,150,Chicken Tacos,Main Course,260.34
+748,150,Nachos,Starter,108.52
+749,150,Soft Drink,Beverage,134.46
+750,150,Ice Cream,Dessert,279.59
+751,151,Grilled Chicken,Main Course,305.64
+752,151,Caesar Salad,Starter,296.04
+753,151,Fish and Chips,Main Course,234.6
+754,151,Soft Drink,Beverage,174.2
+755,151,Ice Cream,Dessert,202.55
+756,152,Chicken Biryani,Main Course,237.51
+757,152,Egg Biryani,Main Course,509.04
+758,152,Paneer Biryani,Main Course,506.88
+759,152,Soft Drink,Beverage,132.78
+760,152,Ice Cream,Dessert,129.6
+761,153,Veg Burrito,Main Course,216.15
+762,153,Chicken Tacos,Main Course,628.63
+763,153,Nachos,Starter,257.07
+764,153,Soft Drink,Beverage,185.66
+765,153,Ice Cream,Dessert,233.33
+766,154,Masala Dosa,Main Course,564.74
+767,154,Idli Sambar,Main Course,231.25
+768,154,Medu Vada,Starter,214.18
+769,154,Soft Drink,Beverage,160.08
+770,154,Ice Cream,Dessert,102.75
+771,155,Chicken Biryani,Main Course,224.98
+772,155,Egg Biryani,Main Course,466.99
+773,155,Paneer Biryani,Main Course,584.35
+774,155,Soft Drink,Beverage,158.87
+775,155,Ice Cream,Dessert,87.97
+776,156,Margherita Pizza,Main Course,635.22
+777,156,Penne Alfredo,Main Course,219.75
+778,156,Garlic Bread,Starter,142.79
+779,156,Soft Drink,Beverage,215.49
+780,156,Ice Cream,Dessert,249.63
+781,157,Grilled Chicken,Main Course,618.29
+782,157,Caesar Salad,Starter,297.79
+783,157,Fish and Chips,Main Course,475.87
+784,157,Soft Drink,Beverage,91.22
+785,157,Ice Cream,Dessert,151.91
+786,158,Veg Burger,Main Course,623.64
+787,158,Chicken Burger,Main Course,580.31
+788,158,French Fries,Starter,177.06
+789,158,Soft Drink,Beverage,107.19
+790,158,Ice Cream,Dessert,145.49
+791,159,Chicken Biryani,Main Course,313.07
+792,159,Egg Biryani,Main Course,580.33
+793,159,Paneer Biryani,Main Course,155.25
+794,159,Soft Drink,Beverage,118.49
+795,159,Ice Cream,Dessert,287.42
+796,160,Masala Dosa,Main Course,421.32
+797,160,Idli Sambar,Main Course,375.22
+798,160,Medu Vada,Starter,164.34
+799,160,Soft Drink,Beverage,53.3
+800,160,Ice Cream,Dessert,129.39
+801,161,Pani Puri,Starter,104.42
+802,161,Samosa,Starter,114.21
+803,161,Kathi Roll,Main Course,231.76
+804,161,Soft Drink,Beverage,94.37
+805,161,Ice Cream,Dessert,82.42
+806,162,Veg Burger,Main Course,625.07
+807,162,Chicken Burger,Main Course,211.91
+808,162,French Fries,Starter,183.45
+809,162,Soft Drink,Beverage,198.31
+810,162,Ice Cream,Dessert,103.44
+811,163,Veg Burrito,Main Course,391.8
+812,163,Chicken Tacos,Main Course,572.39
+813,163,Nachos,Starter,230.38
+814,163,Soft Drink,Beverage,77.86
+815,163,Ice Cream,Dessert,241.81
+816,164,Chicken Korma,Main Course,490.67
+817,164,Galouti Kebab,Starter,177.79
+818,164,Roomali Roti,Main Course,173.15
+819,164,Soft Drink,Beverage,41.42
+820,164,Ice Cream,Dessert,261.59
+821,165,Masala Dosa,Main Course,310.78
+822,165,Idli Sambar,Main Course,218.88
+823,165,Medu Vada,Starter,220.01
+824,165,Soft Drink,Beverage,205.75
+825,165,Ice Cream,Dessert,81.87
+826,166,Chicken Biryani,Main Course,178.07
+827,166,Egg Biryani,Main Course,358.52
+828,166,Paneer Biryani,Main Course,487.98
+829,166,Soft Drink,Beverage,125.7
+830,166,Ice Cream,Dessert,277.46
+831,167,Veg Burger,Main Course,172.04
+832,167,Chicken Burger,Main Course,320.07
+833,167,French Fries,Starter,174.86
+834,167,Soft Drink,Beverage,101.22
+835,167,Ice Cream,Dessert,187.29
+836,168,Hakka Noodles,Main Course,545.29
+837,168,Chilli Paneer,Starter,165.83
+838,168,Spring Rolls,Starter,281.01
+839,168,Soft Drink,Beverage,66.36
+840,168,Ice Cream,Dessert,203.36
+841,169,Butter Chicken,Main Course,337.54
+842,169,Dal Makhani,Main Course,419.61
+843,169,Paneer Tikka,Starter,109.09
+844,169,Soft Drink,Beverage,211.62
+845,169,Ice Cream,Dessert,279.37
+846,170,Pani Puri,Starter,303.13
+847,170,Samosa,Starter,321.05
+848,170,Kathi Roll,Main Course,223.34
+849,170,Soft Drink,Beverage,130.67
+850,170,Ice Cream,Dessert,149.94
+851,171,Grilled Sandwich,Main Course,593.69
+852,171,Club Sandwich,Main Course,244.72
+853,171,Cappuccino,Beverage,79.59
+854,171,Soft Drink,Beverage,163.61
+855,171,Ice Cream,Dessert,99.56
+856,172,Chicken Biryani,Main Course,516.18
+857,172,Egg Biryani,Main Course,284.06
+858,172,Paneer Biryani,Main Course,480.47
+859,172,Soft Drink,Beverage,197.15
+860,172,Ice Cream,Dessert,214.11
+861,173,Grilled Sandwich,Main Course,256.34
+862,173,Club Sandwich,Main Course,174.58
+863,173,Cappuccino,Beverage,48.03
+864,173,Soft Drink,Beverage,55.99
+865,173,Ice Cream,Dessert,207.56
+866,174,Cheesecake,Dessert,156.61
+867,174,Chocolate Cake,Dessert,133.48
+868,174,Brownie,Dessert,128.25
+869,174,Soft Drink,Beverage,210.74
+870,174,Ice Cream,Dessert,106.14
+871,175,Butter Chicken,Main Course,302.41
+872,175,Dal Makhani,Main Course,385.74
+873,175,Paneer Tikka,Starter,80.12
+874,175,Soft Drink,Beverage,205.77
+875,175,Ice Cream,Dessert,101.8
+876,176,Chicken Korma,Main Course,491.24
+877,176,Galouti Kebab,Starter,249.79
+878,176,Roomali Roti,Main Course,554.53
+879,176,Soft Drink,Beverage,157.25
+880,176,Ice Cream,Dessert,249.27
+881,177,Margherita Pizza,Main Course,360.62
+882,177,Penne Alfredo,Main Course,394.35
+883,177,Garlic Bread,Starter,269.45
+884,177,Soft Drink,Beverage,142.32
+885,177,Ice Cream,Dessert,192.54
+886,178,Masala Dosa,Main Course,252.78
+887,178,Idli Sambar,Main Course,279.05
+888,178,Medu Vada,Starter,176.79
+889,178,Soft Drink,Beverage,41.67
+890,178,Ice Cream,Dessert,171.82
+891,179,Butter Chicken,Main Course,151.38
+892,179,Dal Makhani,Main Course,432.51
+893,179,Paneer Tikka,Starter,270.09
+894,179,Soft Drink,Beverage,141.19
+895,179,Ice Cream,Dessert,232.57
+896,180,Chicken Korma,Main Course,150.01
+897,180,Galouti Kebab,Starter,96.05
+898,180,Roomali Roti,Main Course,499.23
+899,180,Soft Drink,Beverage,184.52
+900,180,Ice Cream,Dessert,237.89
+901,181,Grilled Sandwich,Main Course,481.51
+902,181,Club Sandwich,Main Course,503.69
+903,181,Cappuccino,Beverage,173.13
+904,181,Soft Drink,Beverage,170.39
+905,181,Ice Cream,Dessert,242.36
+906,182,Grilled Sandwich,Main Course,187.01
+907,182,Club Sandwich,Main Course,181.64
+908,182,Cappuccino,Beverage,105.0
+909,182,Soft Drink,Beverage,134.97
+910,182,Ice Cream,Dessert,247.78
+911,183,Pani Puri,Starter,170.37
+912,183,Samosa,Starter,154.28
+913,183,Kathi Roll,Main Course,540.72
+914,183,Soft Drink,Beverage,84.88
+915,183,Ice Cream,Dessert,260.59
+916,184,Chicken Korma,Main Course,238.57
+917,184,Galouti Kebab,Starter,177.06
+918,184,Roomali Roti,Main Course,350.54
+919,184,Soft Drink,Beverage,93.91
+920,184,Ice Cream,Dessert,80.74
+921,185,Veg Burger,Main Course,267.75
+922,185,Chicken Burger,Main Course,318.83
+923,185,French Fries,Starter,164.68
+924,185,Soft Drink,Beverage,181.4
+925,185,Ice Cream,Dessert,90.42
+926,186,Pani Puri,Starter,185.02
+927,186,Samosa,Starter,90.13
+928,186,Kathi Roll,Main Course,615.32
+929,186,Soft Drink,Beverage,182.24
+930,186,Ice Cream,Dessert,296.08
+931,187,Veg Burger,Main Course,605.08
+932,187,Chicken Burger,Main Course,307.91
+933,187,French Fries,Starter,266.73
+934,187,Soft Drink,Beverage,95.18
+935,187,Ice Cream,Dessert,275.41
+936,188,Veg Burrito,Main Course,355.38
+937,188,Chicken Tacos,Main Course,337.94
+938,188,Nachos,Starter,326.8
+939,188,Soft Drink,Beverage,190.61
+940,188,Ice Cream,Dessert,292.61
+941,189,Hakka Noodles,Main Course,183.24
+942,189,Chilli Paneer,Starter,145.7
+943,189,Spring Rolls,Starter,161.23
+944,189,Soft Drink,Beverage,116.38
+945,189,Ice Cream,Dessert,184.09
+946,190,Pani Puri,Starter,158.7
+947,190,Samosa,Starter,293.42
+948,190,Kathi Roll,Main Course,261.62
+949,190,Soft Drink,Beverage,165.37
+950,190,Ice Cream,Dessert,267.39
+951,191,Cheesecake,Dessert,212.81
+952,191,Chocolate Cake,Dessert,157.91
+953,191,Brownie,Dessert,121.34
+954,191,Soft Drink,Beverage,64.18
+955,191,Ice Cream,Dessert,243.72
+956,192,Grilled Sandwich,Main Course,384.57
+957,192,Club Sandwich,Main Course,173.16
+958,192,Cappuccino,Beverage,217.09
+959,192,Soft Drink,Beverage,160.83
+960,192,Ice Cream,Dessert,265.72
+961,193,Butter Chicken,Main Course,369.09
+962,193,Dal Makhani,Main Course,627.72
+963,193,Paneer Tikka,Starter,133.87
+964,193,Soft Drink,Beverage,73.32
+965,193,Ice Cream,Dessert,275.87
+966,194,Grilled Sandwich,Main Course,595.86
+967,194,Club Sandwich,Main Course,399.51
+968,194,Cappuccino,Beverage,62.64
+969,194,Soft Drink,Beverage,94.94
+970,194,Ice Cream,Dessert,245.91
+971,195,Veg Burrito,Main Course,573.0
+972,195,Chicken Tacos,Main Course,323.83
+973,195,Nachos,Starter,96.53
+974,195,Soft Drink,Beverage,159.83
+975,195,Ice Cream,Dessert,242.69
+976,196,Veg Burger,Main Course,362.01
+977,196,Chicken Burger,Main Course,441.55
+978,196,French Fries,Starter,346.59
+979,196,Soft Drink,Beverage,84.1
+980,196,Ice Cream,Dessert,206.06
+981,197,Butter Chicken,Main Course,455.48
+982,197,Dal Makhani,Main Course,424.55
+983,197,Paneer Tikka,Starter,314.66
+984,197,Soft Drink,Beverage,148.9
+985,197,Ice Cream,Dessert,191.74
+986,198,Margherita Pizza,Main Course,211.51
+987,198,Penne Alfredo,Main Course,501.6
+988,198,Garlic Bread,Starter,115.67
+989,198,Soft Drink,Beverage,44.78
+990,198,Ice Cream,Dessert,187.48
+991,199,Grilled Sandwich,Main Course,436.22
+992,199,Club Sandwich,Main Course,649.53
+993,199,Cappuccino,Beverage,168.22
+994,199,Soft Drink,Beverage,192.75
+995,199,Ice Cream,Dessert,156.21
+996,200,Pani Puri,Starter,217.41
+997,200,Samosa,Starter,343.05
+998,200,Kathi Roll,Main Course,358.69
+999,200,Soft Drink,Beverage,185.31
+1000,200,Ice Cream,Dessert,195.72
+1001,201,Chicken Korma,Main Course,261.98
+1002,201,Galouti Kebab,Starter,236.71
+1003,201,Roomali Roti,Main Course,259.03
+1004,201,Soft Drink,Beverage,40.54
+1005,201,Ice Cream,Dessert,131.9
+1006,202,Veg Burrito,Main Course,246.57
+1007,202,Chicken Tacos,Main Course,335.46
+1008,202,Nachos,Starter,319.92
+1009,202,Soft Drink,Beverage,109.81
+1010,202,Ice Cream,Dessert,265.94
+1011,203,Pani Puri,Starter,230.02
+1012,203,Samosa,Starter,82.06
+1013,203,Kathi Roll,Main Course,244.37
+1014,203,Soft Drink,Beverage,207.63
+1015,203,Ice Cream,Dessert,212.92
+1016,204,Margherita Pizza,Main Course,614.77
+1017,204,Penne Alfredo,Main Course,305.06
+1018,204,Garlic Bread,Starter,273.47
+1019,204,Soft Drink,Beverage,178.96
+1020,204,Ice Cream,Dessert,294.65
+1021,205,Hakka Noodles,Main Course,159.09
+1022,205,Chilli Paneer,Starter,337.1
+1023,205,Spring Rolls,Starter,185.73
+1024,205,Soft Drink,Beverage,190.84
+1025,205,Ice Cream,Dessert,199.84
+1026,206,Veg Burrito,Main Course,432.32
+1027,206,Chicken Tacos,Main Course,329.69
+1028,206,Nachos,Starter,303.69
+1029,206,Soft Drink,Beverage,87.52
+1030,206,Ice Cream,Dessert,188.29
+1031,207,Veg Burger,Main Course,430.09
+1032,207,Chicken Burger,Main Course,521.26
+1033,207,French Fries,Starter,207.34
+1034,207,Soft Drink,Beverage,162.45
+1035,207,Ice Cream,Dessert,186.76
+1036,208,Veg Burrito,Main Course,479.66
+1037,208,Chicken Tacos,Main Course,487.07
+1038,208,Nachos,Starter,271.55
+1039,208,Soft Drink,Beverage,188.19
+1040,208,Ice Cream,Dessert,198.96
+1041,209,Grilled Chicken,Main Course,246.64
+1042,209,Caesar Salad,Starter,263.5
+1043,209,Fish and Chips,Main Course,188.56
+1044,209,Soft Drink,Beverage,79.41
+1045,209,Ice Cream,Dessert,254.27
+1046,210,Chicken Korma,Main Course,367.54
+1047,210,Galouti Kebab,Starter,214.47
+1048,210,Roomali Roti,Main Course,643.7
+1049,210,Soft Drink,Beverage,82.33
+1050,210,Ice Cream,Dessert,84.3
+1051,211,Butter Chicken,Main Course,205.69
+1052,211,Dal Makhani,Main Course,272.25
+1053,211,Paneer Tikka,Starter,276.0
+1054,211,Soft Drink,Beverage,179.65
+1055,211,Ice Cream,Dessert,204.41
+1056,212,Veg Burrito,Main Course,277.52
+1057,212,Chicken Tacos,Main Course,410.87
+1058,212,Nachos,Starter,84.04
+1059,212,Soft Drink,Beverage,162.72
+1060,212,Ice Cream,Dessert,215.15
+1061,213,Veg Burger,Main Course,160.9
+1062,213,Chicken Burger,Main Course,558.51
+1063,213,French Fries,Starter,286.13
+1064,213,Soft Drink,Beverage,95.48
+1065,213,Ice Cream,Dessert,219.78
+1066,214,Masala Dosa,Main Course,450.75
+1067,214,Idli Sambar,Main Course,221.59
+1068,214,Medu Vada,Starter,132.18
+1069,214,Soft Drink,Beverage,162.98
+1070,214,Ice Cream,Dessert,285.38
+1071,215,Grilled Sandwich,Main Course,438.14
+1072,215,Club Sandwich,Main Course,433.91
+1073,215,Cappuccino,Beverage,156.4
+1074,215,Soft Drink,Beverage,119.3
+1075,215,Ice Cream,Dessert,91.92
+1076,216,Butter Chicken,Main Course,348.25
+1077,216,Dal Makhani,Main Course,600.13
+1078,216,Paneer Tikka,Starter,297.34
+1079,216,Soft Drink,Beverage,206.94
+1080,216,Ice Cream,Dessert,113.62
+1081,217,Margherita Pizza,Main Course,402.98
+1082,217,Penne Alfredo,Main Course,442.36
+1083,217,Garlic Bread,Starter,136.68
+1084,217,Soft Drink,Beverage,76.17
+1085,217,Ice Cream,Dessert,252.05
+1086,218,Chicken Biryani,Main Course,485.93
+1087,218,Egg Biryani,Main Course,473.59
+1088,218,Paneer Biryani,Main Course,283.49
+1089,218,Soft Drink,Beverage,131.22
+1090,218,Ice Cream,Dessert,85.08
+1091,219,Chicken Korma,Main Course,214.97
+1092,219,Galouti Kebab,Starter,219.93
+1093,219,Roomali Roti,Main Course,304.84
+1094,219,Soft Drink,Beverage,213.82
+1095,219,Ice Cream,Dessert,183.73
+1096,220,Grilled Sandwich,Main Course,191.78
+1097,220,Club Sandwich,Main Course,158.92
+1098,220,Cappuccino,Beverage,170.55
+1099,220,Soft Drink,Beverage,70.87
+1100,220,Ice Cream,Dessert,121.32
+1101,221,Veg Burrito,Main Course,361.9
+1102,221,Chicken Tacos,Main Course,282.03
+1103,221,Nachos,Starter,246.48
+1104,221,Soft Drink,Beverage,127.42
+1105,221,Ice Cream,Dessert,104.52
+1106,222,Chicken Biryani,Main Course,542.37
+1107,222,Egg Biryani,Main Course,362.93
+1108,222,Paneer Biryani,Main Course,455.42
+1109,222,Soft Drink,Beverage,40.71
+1110,222,Ice Cream,Dessert,217.81
+1111,223,Cheesecake,Dessert,142.23
+1112,223,Chocolate Cake,Dessert,188.76
+1113,223,Brownie,Dessert,145.5
+1114,223,Soft Drink,Beverage,219.33
+1115,223,Ice Cream,Dessert,130.79
+1116,224,Grilled Chicken,Main Course,606.43
+1117,224,Caesar Salad,Starter,327.85
+1118,224,Fish and Chips,Main Course,360.5
+1119,224,Soft Drink,Beverage,94.72
+1120,224,Ice Cream,Dessert,163.83
+1121,225,Cheesecake,Dessert,297.65
+1122,225,Chocolate Cake,Dessert,216.14
+1123,225,Brownie,Dessert,199.85
+1124,225,Soft Drink,Beverage,46.47
+1125,225,Ice Cream,Dessert,266.53
+1126,226,Margherita Pizza,Main Course,191.9
+1127,226,Penne Alfredo,Main Course,173.49
+1128,226,Garlic Bread,Starter,154.21
+1129,226,Soft Drink,Beverage,125.64
+1130,226,Ice Cream,Dessert,276.96
+1131,227,Cheesecake,Dessert,253.82
+1132,227,Chocolate Cake,Dessert,123.48
+1133,227,Brownie,Dessert,161.86
+1134,227,Soft Drink,Beverage,180.44
+1135,227,Ice Cream,Dessert,195.96
+1136,228,Margherita Pizza,Main Course,237.25
+1137,228,Penne Alfredo,Main Course,348.03
+1138,228,Garlic Bread,Starter,249.0
+1139,228,Soft Drink,Beverage,215.18
+1140,228,Ice Cream,Dessert,225.6
+1141,229,Chicken Korma,Main Course,158.1
+1142,229,Galouti Kebab,Starter,270.35
+1143,229,Roomali Roti,Main Course,275.43
+1144,229,Soft Drink,Beverage,195.19
+1145,229,Ice Cream,Dessert,164.46
+1146,230,Veg Burger,Main Course,249.81
+1147,230,Chicken Burger,Main Course,383.97
+1148,230,French Fries,Starter,148.9
+1149,230,Soft Drink,Beverage,82.45
+1150,230,Ice Cream,Dessert,206.12
+1151,231,Margherita Pizza,Main Course,533.67
+1152,231,Penne Alfredo,Main Course,567.48
+1153,231,Garlic Bread,Starter,187.37
+1154,231,Soft Drink,Beverage,52.02
+1155,231,Ice Cream,Dessert,186.47
+1156,232,Butter Chicken,Main Course,366.89
+1157,232,Dal Makhani,Main Course,248.49
+1158,232,Paneer Tikka,Starter,321.96
+1159,232,Soft Drink,Beverage,215.35
+1160,232,Ice Cream,Dessert,91.38
+1161,233,Veg Burrito,Main Course,547.87
+1162,233,Chicken Tacos,Main Course,472.86
+1163,233,Nachos,Starter,150.59
+1164,233,Soft Drink,Beverage,154.33
+1165,233,Ice Cream,Dessert,108.3
+1166,234,Cheesecake,Dessert,95.27
+1167,234,Chocolate Cake,Dessert,298.57
+1168,234,Brownie,Dessert,220.0
+1169,234,Soft Drink,Beverage,85.58
+1170,234,Ice Cream,Dessert,179.01
+1171,235,Masala Dosa,Main Course,625.04
+1172,235,Idli Sambar,Main Course,369.36
+1173,235,Medu Vada,Starter,323.12
+1174,235,Soft Drink,Beverage,196.39
+1175,235,Ice Cream,Dessert,155.71
+1176,236,Chicken Biryani,Main Course,498.0
+1177,236,Egg Biryani,Main Course,480.25
+1178,236,Paneer Biryani,Main Course,535.61
+1179,236,Soft Drink,Beverage,105.87
+1180,236,Ice Cream,Dessert,91.49
+1181,237,Margherita Pizza,Main Course,235.52
+1182,237,Penne Alfredo,Main Course,458.28
+1183,237,Garlic Bread,Starter,289.28
+1184,237,Soft Drink,Beverage,176.09
+1185,237,Ice Cream,Dessert,208.41
+1186,238,Grilled Chicken,Main Course,192.38
+1187,238,Caesar Salad,Starter,84.67
+1188,238,Fish and Chips,Main Course,541.07
+1189,238,Soft Drink,Beverage,138.89
+1190,238,Ice Cream,Dessert,252.2
+1191,239,Grilled Chicken,Main Course,231.39
+1192,239,Caesar Salad,Starter,190.0
+1193,239,Fish and Chips,Main Course,609.58
+1194,239,Soft Drink,Beverage,70.89
+1195,239,Ice Cream,Dessert,93.54
+1196,240,Cheesecake,Dessert,223.76
+1197,240,Chocolate Cake,Dessert,210.8
+1198,240,Brownie,Dessert,289.45
+1199,240,Soft Drink,Beverage,203.16
+1200,240,Ice Cream,Dessert,244.87
+1201,241,Chicken Korma,Main Course,159.58
+1202,241,Galouti Kebab,Starter,209.7
+1203,241,Roomali Roti,Main Course,598.05
+1204,241,Soft Drink,Beverage,118.06
+1205,241,Ice Cream,Dessert,291.67
+1206,242,Butter Chicken,Main Course,476.24
+1207,242,Dal Makhani,Main Course,204.73
+1208,242,Paneer Tikka,Starter,217.5
+1209,242,Soft Drink,Beverage,165.21
+1210,242,Ice Cream,Dessert,94.38
+1211,243,Hakka Noodles,Main Course,322.32
+1212,243,Chilli Paneer,Starter,273.61
+1213,243,Spring Rolls,Starter,122.41
+1214,243,Soft Drink,Beverage,102.7
+1215,243,Ice Cream,Dessert,231.78
+1216,244,Masala Dosa,Main Course,537.77
+1217,244,Idli Sambar,Main Course,409.26
+1218,244,Medu Vada,Starter,338.35
+1219,244,Soft Drink,Beverage,206.56
+1220,244,Ice Cream,Dessert,184.16
+1221,245,Pani Puri,Starter,123.27
+1222,245,Samosa,Starter,288.69
+1223,245,Kathi Roll,Main Course,271.57
+1224,245,Soft Drink,Beverage,191.71
+1225,245,Ice Cream,Dessert,209.17
+1226,246,Masala Dosa,Main Course,347.05
+1227,246,Idli Sambar,Main Course,428.19
+1228,246,Medu Vada,Starter,223.86
+1229,246,Soft Drink,Beverage,206.45
+1230,246,Ice Cream,Dessert,127.16
+1231,247,Cheesecake,Dessert,284.19
+1232,247,Chocolate Cake,Dessert,86.9
+1233,247,Brownie,Dessert,249.22
+1234,247,Soft Drink,Beverage,205.54
+1235,247,Ice Cream,Dessert,166.69
+1236,248,Grilled Chicken,Main Course,186.53
+1237,248,Caesar Salad,Starter,297.26
+1238,248,Fish and Chips,Main Course,571.43
+1239,248,Soft Drink,Beverage,100.53
+1240,248,Ice Cream,Dessert,194.09
+1241,249,Margherita Pizza,Main Course,554.73
+1242,249,Penne Alfredo,Main Course,246.02
+1243,249,Garlic Bread,Starter,249.82
+1244,249,Soft Drink,Beverage,117.51
+1245,249,Ice Cream,Dessert,118.37
+1246,250,Cheesecake,Dessert,262.92
+1247,250,Chocolate Cake,Dessert,151.43
+1248,250,Brownie,Dessert,285.57
+1249,250,Soft Drink,Beverage,142.41
+1250,250,Ice Cream,Dessert,193.19
+1251,251,Veg Burrito,Main Course,361.65
+1252,251,Chicken Tacos,Main Course,350.34
+1253,251,Nachos,Starter,300.85
+1254,251,Soft Drink,Beverage,161.95
+1255,251,Ice Cream,Dessert,250.21
+1256,252,Chicken Korma,Main Course,360.54
+1257,252,Galouti Kebab,Starter,150.59
+1258,252,Roomali Roti,Main Course,193.43
+1259,252,Soft Drink,Beverage,179.8
+1260,252,Ice Cream,Dessert,171.36
+1261,253,Chicken Korma,Main Course,404.61
+1262,253,Galouti Kebab,Starter,206.72
+1263,253,Roomali Roti,Main Course,365.57
+1264,253,Soft Drink,Beverage,163.1
+1265,253,Ice Cream,Dessert,213.92
+1266,254,Hakka Noodles,Main Course,636.03
+1267,254,Chilli Paneer,Starter,117.5
+1268,254,Spring Rolls,Starter,234.85
+1269,254,Soft Drink,Beverage,51.38
+1270,254,Ice Cream,Dessert,257.74
+1271,255,Chicken Korma,Main Course,458.16
+1272,255,Galouti Kebab,Starter,195.66
+1273,255,Roomali Roti,Main Course,551.12
+1274,255,Soft Drink,Beverage,121.9
+1275,255,Ice Cream,Dessert,130.11
+1276,256,Veg Burrito,Main Course,386.25
+1277,256,Chicken Tacos,Main Course,185.42
+1278,256,Nachos,Starter,322.42
+1279,256,Soft Drink,Beverage,171.57
+1280,256,Ice Cream,Dessert,247.27
+1281,257,Veg Burger,Main Course,587.25
+1282,257,Chicken Burger,Main Course,545.79
+1283,257,French Fries,Starter,196.6
+1284,257,Soft Drink,Beverage,61.35
+1285,257,Ice Cream,Dessert,162.14
+1286,258,Hakka Noodles,Main Course,617.04
+1287,258,Chilli Paneer,Starter,336.25
+1288,258,Spring Rolls,Starter,287.33
+1289,258,Soft Drink,Beverage,76.8
+1290,258,Ice Cream,Dessert,122.78
+1291,259,Grilled Sandwich,Main Course,589.89
+1292,259,Club Sandwich,Main Course,220.96
+1293,259,Cappuccino,Beverage,145.14
+1294,259,Soft Drink,Beverage,108.09
+1295,259,Ice Cream,Dessert,146.44
+1296,260,Cheesecake,Dessert,229.02
+1297,260,Chocolate Cake,Dessert,291.11
+1298,260,Brownie,Dessert,251.08
+1299,260,Soft Drink,Beverage,127.51
+1300,260,Ice Cream,Dessert,176.96
+1301,261,Butter Chicken,Main Course,603.83
+1302,261,Dal Makhani,Main Course,439.05
+1303,261,Paneer Tikka,Starter,214.09
+1304,261,Soft Drink,Beverage,162.91
+1305,261,Ice Cream,Dessert,132.17
+1306,262,Pani Puri,Starter,97.21
+1307,262,Samosa,Starter,310.88
+1308,262,Kathi Roll,Main Course,453.63
+1309,262,Soft Drink,Beverage,69.68
+1310,262,Ice Cream,Dessert,145.57
+1311,263,Hakka Noodles,Main Course,644.97
+1312,263,Chilli Paneer,Starter,251.29
+1313,263,Spring Rolls,Starter,251.75
+1314,263,Soft Drink,Beverage,52.99
+1315,263,Ice Cream,Dessert,293.18
+1316,264,Margherita Pizza,Main Course,596.39
+1317,264,Penne Alfredo,Main Course,423.89
+1318,264,Garlic Bread,Starter,163.54
+1319,264,Soft Drink,Beverage,165.65
+1320,264,Ice Cream,Dessert,263.34
+1321,265,Chicken Biryani,Main Course,543.06
+1322,265,Egg Biryani,Main Course,638.52
+1323,265,Paneer Biryani,Main Course,468.43
+1324,265,Soft Drink,Beverage,97.82
+1325,265,Ice Cream,Dessert,189.54
+1326,266,Grilled Sandwich,Main Course,558.16
+1327,266,Club Sandwich,Main Course,282.67
+1328,266,Cappuccino,Beverage,81.65
+1329,266,Soft Drink,Beverage,170.47
+1330,266,Ice Cream,Dessert,177.77
+1331,267,Veg Burrito,Main Course,558.29
+1332,267,Chicken Tacos,Main Course,221.84
+1333,267,Nachos,Starter,170.64
+1334,267,Soft Drink,Beverage,88.26
+1335,267,Ice Cream,Dessert,233.53
+1336,268,Hakka Noodles,Main Course,529.66
+1337,268,Chilli Paneer,Starter,203.12
+1338,268,Spring Rolls,Starter,209.07
+1339,268,Soft Drink,Beverage,63.77
+1340,268,Ice Cream,Dessert,234.4
+1341,269,Margherita Pizza,Main Course,646.16
+1342,269,Penne Alfredo,Main Course,538.96
+1343,269,Garlic Bread,Starter,140.24
+1344,269,Soft Drink,Beverage,152.16
+1345,269,Ice Cream,Dessert,144.89
+1346,270,Chicken Biryani,Main Course,165.09
+1347,270,Egg Biryani,Main Course,239.91
+1348,270,Paneer Biryani,Main Course,201.3
+1349,270,Soft Drink,Beverage,75.27
+1350,270,Ice Cream,Dessert,255.03
+1351,271,Veg Burrito,Main Course,296.42
+1352,271,Chicken Tacos,Main Course,528.52
+1353,271,Nachos,Starter,336.19
+1354,271,Soft Drink,Beverage,143.37
+1355,271,Ice Cream,Dessert,186.79
+1356,272,Grilled Chicken,Main Course,525.06
+1357,272,Caesar Salad,Starter,106.21
+1358,272,Fish and Chips,Main Course,364.11
+1359,272,Soft Drink,Beverage,129.79
+1360,272,Ice Cream,Dessert,262.83
+1361,273,Chicken Korma,Main Course,557.11
+1362,273,Galouti Kebab,Starter,309.03
+1363,273,Roomali Roti,Main Course,498.94
+1364,273,Soft Drink,Beverage,135.5
+1365,273,Ice Cream,Dessert,262.13
+1366,274,Cheesecake,Dessert,272.12
+1367,274,Chocolate Cake,Dessert,185.71
+1368,274,Brownie,Dessert,296.85
+1369,274,Soft Drink,Beverage,197.47
+1370,274,Ice Cream,Dessert,192.3
+1371,275,Grilled Chicken,Main Course,184.64
+1372,275,Caesar Salad,Starter,140.61
+1373,275,Fish and Chips,Main Course,538.2
+1374,275,Soft Drink,Beverage,60.01
+1375,275,Ice Cream,Dessert,183.36
+1376,276,Veg Burrito,Main Course,452.43
+1377,276,Chicken Tacos,Main Course,589.17
+1378,276,Nachos,Starter,308.72
+1379,276,Soft Drink,Beverage,177.57
+1380,276,Ice Cream,Dessert,169.69
+1381,277,Cheesecake,Dessert,111.29
+1382,277,Chocolate Cake,Dessert,227.32
+1383,277,Brownie,Dessert,119.88
+1384,277,Soft Drink,Beverage,141.04
+1385,277,Ice Cream,Dessert,295.75
+1386,278,Grilled Sandwich,Main Course,425.15
+1387,278,Club Sandwich,Main Course,472.78
+1388,278,Cappuccino,Beverage,161.96
+1389,278,Soft Drink,Beverage,189.47
+1390,278,Ice Cream,Dessert,175.7
+1391,279,Grilled Chicken,Main Course,398.75
+1392,279,Caesar Salad,Starter,127.51
+1393,279,Fish and Chips,Main Course,457.34
+1394,279,Soft Drink,Beverage,93.24
+1395,279,Ice Cream,Dessert,191.68
+1396,280,Hakka Noodles,Main Course,533.28
+1397,280,Chilli Paneer,Starter,84.74
+1398,280,Spring Rolls,Starter,232.26
+1399,280,Soft Drink,Beverage,71.22
+1400,280,Ice Cream,Dessert,141.46
+1401,281,Chicken Biryani,Main Course,167.36
+1402,281,Egg Biryani,Main Course,234.73
+1403,281,Paneer Biryani,Main Course,643.31
+1404,281,Soft Drink,Beverage,219.73
+1405,281,Ice Cream,Dessert,238.37
+1406,282,Cheesecake,Dessert,214.61
+1407,282,Chocolate Cake,Dessert,250.94
+1408,282,Brownie,Dessert,277.24
+1409,282,Soft Drink,Beverage,133.47
+1410,282,Ice Cream,Dessert,87.76
+1411,283,Butter Chicken,Main Course,504.7
+1412,283,Dal Makhani,Main Course,642.3
+1413,283,Paneer Tikka,Starter,149.67
+1414,283,Soft Drink,Beverage,123.42
+1415,283,Ice Cream,Dessert,159.48
+1416,284,Grilled Sandwich,Main Course,345.23
+1417,284,Club Sandwich,Main Course,510.7
+1418,284,Cappuccino,Beverage,108.11
+1419,284,Soft Drink,Beverage,209.4
+1420,284,Ice Cream,Dessert,253.72
+1421,285,Veg Burrito,Main Course,163.82
+1422,285,Chicken Tacos,Main Course,559.27
+1423,285,Nachos,Starter,288.67
+1424,285,Soft Drink,Beverage,132.97
+1425,285,Ice Cream,Dessert,189.3
+1426,286,Hakka Noodles,Main Course,567.76
+1427,286,Chilli Paneer,Starter,194.69
+1428,286,Spring Rolls,Starter,123.05
+1429,286,Soft Drink,Beverage,96.32
+1430,286,Ice Cream,Dessert,138.34
+1431,287,Pani Puri,Starter,263.89
+1432,287,Samosa,Starter,128.3
+1433,287,Kathi Roll,Main Course,472.39
+1434,287,Soft Drink,Beverage,123.87
+1435,287,Ice Cream,Dessert,264.73
+1436,288,Chicken Biryani,Main Course,392.5
+1437,288,Egg Biryani,Main Course,614.9
+1438,288,Paneer Biryani,Main Course,600.23
+1439,288,Soft Drink,Beverage,73.35
+1440,288,Ice Cream,Dessert,230.96
+1441,289,Veg Burrito,Main Course,257.31
+1442,289,Chicken Tacos,Main Course,561.65
+1443,289,Nachos,Starter,251.65
+1444,289,Soft Drink,Beverage,92.94
+1445,289,Ice Cream,Dessert,134.81
+1446,290,Veg Burger,Main Course,364.79
+1447,290,Chicken Burger,Main Course,550.36
+1448,290,French Fries,Starter,294.96
+1449,290,Soft Drink,Beverage,46.01
+1450,290,Ice Cream,Dessert,146.5
+1451,291,Masala Dosa,Main Course,361.43
+1452,291,Idli Sambar,Main Course,442.79
+1453,291,Medu Vada,Starter,120.37
+1454,291,Soft Drink,Beverage,100.35
+1455,291,Ice Cream,Dessert,274.83
+1456,292,Cheesecake,Dessert,184.84
+1457,292,Chocolate Cake,Dessert,243.71
+1458,292,Brownie,Dessert,186.65
+1459,292,Soft Drink,Beverage,123.7
+1460,292,Ice Cream,Dessert,216.82
+1461,293,Butter Chicken,Main Course,279.68
+1462,293,Dal Makhani,Main Course,274.9
+1463,293,Paneer Tikka,Starter,347.13
+1464,293,Soft Drink,Beverage,196.42
+1465,293,Ice Cream,Dessert,242.31
+1466,294,Hakka Noodles,Main Course,218.57
+1467,294,Chilli Paneer,Starter,88.16
+1468,294,Spring Rolls,Starter,127.36
+1469,294,Soft Drink,Beverage,208.79
+1470,294,Ice Cream,Dessert,259.58
+1471,295,Veg Burrito,Main Course,411.54
+1472,295,Chicken Tacos,Main Course,634.39
+1473,295,Nachos,Starter,119.58
+1474,295,Soft Drink,Beverage,140.65
+1475,295,Ice Cream,Dessert,120.31
+1476,296,Veg Burrito,Main Course,303.21
+1477,296,Chicken Tacos,Main Course,620.07
+1478,296,Nachos,Starter,314.44
+1479,296,Soft Drink,Beverage,58.32
+1480,296,Ice Cream,Dessert,134.9
+1481,297,Butter Chicken,Main Course,447.25
+1482,297,Dal Makhani,Main Course,180.68
+1483,297,Paneer Tikka,Starter,228.52
+1484,297,Soft Drink,Beverage,145.21
+1485,297,Ice Cream,Dessert,144.01
+1486,298,Chicken Biryani,Main Course,296.56
+1487,298,Egg Biryani,Main Course,264.54
+1488,298,Paneer Biryani,Main Course,617.84
+1489,298,Soft Drink,Beverage,110.0
+1490,298,Ice Cream,Dessert,208.76
+1491,299,Masala Dosa,Main Course,300.79
+1492,299,Idli Sambar,Main Course,501.33
+1493,299,Medu Vada,Starter,107.39
+1494,299,Soft Drink,Beverage,52.9
+1495,299,Ice Cream,Dessert,243.74
+1496,300,Margherita Pizza,Main Course,513.33
+1497,300,Penne Alfredo,Main Course,282.5
+1498,300,Garlic Bread,Starter,175.86
+1499,300,Soft Drink,Beverage,212.31
+1500,300,Ice Cream,Dessert,102.95
